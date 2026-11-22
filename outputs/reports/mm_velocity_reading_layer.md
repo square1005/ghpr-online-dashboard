@@ -26,18 +26,18 @@ Net 8W is the current swing baseline. Net 26W is the research candidate because 
 
 | Field | Value |
 |---|---|
-| date | `2026-11-03` |
-| gold_close | `3,940.40` |
-| long_baseline_8w | `-28.21 pct points` |
-| long_candidate_26w | `-11.54 pct points` |
+| date | `2026-11-17` |
+| gold_close | `3,864.20` |
+| long_baseline_8w | `-18.59 pct points` |
+| long_candidate_26w | `-10.26 pct points` |
 | long_alignment_status | `SAME_DIRECTION_NEGATIVE` |
-| short_baseline_8w | `19.23 pct points` |
-| short_candidate_2w | `5.77 pct points` |
-| short_candidate_4w | `8.33 pct points` |
-| short_candidate_fast_avg | `7.05 pct points` |
+| short_baseline_8w | `21.79 pct points` |
+| short_candidate_2w | `1.92 pct points` |
+| short_candidate_4w | `7.69 pct points` |
+| short_candidate_fast_avg | `4.81 pct points` |
 | short_alignment_status | `SAME_DIRECTION_POSITIVE` |
-| net_baseline_8w | `-33.33 pct points` |
-| net_candidate_26w | `-5.13 pct points` |
+| net_baseline_8w | `-26.28 pct points` |
+| net_candidate_26w | `-5.77 pct points` |
 | net_alignment_status | `SAME_DIRECTION_NEGATIVE` |
 | overall_velocity_reading | `MEDIUM_TERM_STRUCTURE_WEAKENING` |
 
@@ -45,9 +45,9 @@ Net 8W is the current swing baseline. Net 26W is the research candidate because 
 
 | Reading | Count |
 |---|---:|
-| MEDIUM_TERM_STRUCTURE_WEAKENING | 394 |
+| MEDIUM_TERM_STRUCTURE_WEAKENING | 395 |
 | MEDIUM_TERM_PARTICIPATION_BUILDING | 333 |
-| MIXED_STRUCTURE | 111 |
+| MIXED_STRUCTURE | 112 |
 | SHORT_TERM_RECOVERY_MEDIUM_TERM_UNCONFIRMED | 53 |
 | SHORT_TERM_ONLY_REACTION | 6 |
 

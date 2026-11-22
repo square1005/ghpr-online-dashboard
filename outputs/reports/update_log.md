@@ -2,11 +2,11 @@
 
 - Status: `success`
 - Update mode: `full`
-- Started UTC: `2026-11-15T00:00:03.913964+00:00`
-- Finished UTC: `2026-11-15T00:01:45.783617+00:00`
+- Started UTC: `2026-11-22T00:00:04.198073+00:00`
+- Finished UTC: `2026-11-22T00:01:36.071687+00:00`
 - Latest dataset date before update: `2026-11-03`
-- Latest dataset date after update: `2026-11-03`
-- Latest CFTC available date: `2026-11-03`
+- Latest dataset date after update: `2026-11-17`
+- Latest CFTC available date: `2026-11-17`
 - Data is current: `true`
 - Stale reason: `N/A`
 - Runtime note: `Cloud runtime file writes may be ephemeral; commit refreshed outputs to GitHub for durable deployment data.`
@@ -18,13 +18,13 @@
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/build_master_dataset.py`
 - Exit code: `0`
-- Elapsed seconds: `27.32`
+- Elapsed seconds: `19.91`
 
 #### stdout
 
 ```text
-Built 897 rows
-Output: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\ghpr_master_weekly.csv
+Built 899 rows
+Output: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\ghpr_master_weekly.csv
 ```
 
 #### stderr
@@ -37,16 +37,16 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/factor_analysis.py`
 - Exit code: `0`
-- Elapsed seconds: `18.54`
+- Elapsed seconds: `16.72`
 
 #### stdout
 
 ```text
 Built 160 factor bucket rows
-CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\single_factor_decile_analysis.csv
-Markdown: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\single_factor_decile_analysis.md
-Train/Test CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\single_factor_train_test_analysis.csv
-Regime CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\single_factor_regime_analysis.csv
+CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\single_factor_decile_analysis.csv
+Markdown: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\single_factor_decile_analysis.md
+Train/Test CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\single_factor_train_test_analysis.csv
+Regime CSV: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\single_factor_regime_analysis.csv
 ```
 
 #### stderr
@@ -59,36 +59,36 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/plot_engine.py`
 - Exit code: `0`
-- Elapsed seconds: `9.18`
+- Elapsed seconds: `10.11`
 
 #### stdout
 
 ```text
 Created 6 charts
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\gold_price_vs_mm_net_percentile.png
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\gold_price_vs_producer_net_percentile.png
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\gold_price_vs_total_oi_percentile.png
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\forward_return_by_mm_percentile_bucket.png
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\forward_return_by_producer_percentile_bucket.png
-D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\charts\forward_return_by_oi_percentile_bucket.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\gold_price_vs_mm_net_percentile.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\gold_price_vs_producer_net_percentile.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\gold_price_vs_total_oi_percentile.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\forward_return_by_mm_percentile_bucket.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\forward_return_by_producer_percentile_bucket.png
+D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\charts\forward_return_by_oi_percentile_bucket.png
 ```
 
 #### stderr
 
 ```text
-N/A
+Matplotlib is building the font cache; this may take a moment.
 ```
 
 ### Generate factor research report
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/report_engine.py`
 - Exit code: `0`
-- Elapsed seconds: `9.33`
+- Elapsed seconds: `11.02`
 
 #### stdout
 
 ```text
-Report: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\ghpr_factor_report.md
+Report: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\ghpr_factor_report.md
 ```
 
 #### stderr
@@ -101,13 +101,13 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/historical_similarity_engine.py`
 - Exit code: `0`
-- Elapsed seconds: `2.65`
+- Elapsed seconds: `2.46`
 
 #### stdout
 
 ```text
-Wrote D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\hse_current_similarity.csv
-Wrote D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\hse_current_similarity_report.md
+Wrote D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\hse_current_similarity.csv
+Wrote D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\hse_current_similarity_report.md
 ```
 
 #### stderr
@@ -120,14 +120,14 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/mm_lifecycle_research.py`
 - Exit code: `0`
-- Elapsed seconds: `10.83`
+- Elapsed seconds: `10.43`
 
 #### stdout
 
 ```text
-Wrote MM lifecycle dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\mm_lifecycle_dataset.csv
-Wrote MM lifecycle summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\mm_lifecycle_summary.md
-Rows: 897
+Wrote MM lifecycle dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\mm_lifecycle_dataset.csv
+Wrote MM lifecycle summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\mm_lifecycle_summary.md
+Rows: 899
 Scope: historical statistics / research reference only
 ```
 
@@ -141,14 +141,14 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/mm_structure_lifecycle_research.py`
 - Exit code: `0`
-- Elapsed seconds: `8.24`
+- Elapsed seconds: `7.29`
 
 #### stdout
 
 ```text
-Wrote MM structure lifecycle dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\mm_structure_lifecycle_dataset.csv
-Wrote MM structure lifecycle summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\mm_structure_lifecycle_summary.md
-Rows: 897
+Wrote MM structure lifecycle dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\mm_structure_lifecycle_dataset.csv
+Wrote MM structure lifecycle summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\mm_structure_lifecycle_summary.md
+Rows: 899
 Scope: historical structure research only
 ```
 
@@ -162,14 +162,14 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/mm_velocity_window_discovery.py`
 - Exit code: `0`
-- Elapsed seconds: `8.64`
+- Elapsed seconds: `7.73`
 
 #### stdout
 
 ```text
-Wrote velocity window dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\mm_velocity_window_dataset.csv
-Wrote velocity window summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\mm_velocity_window_summary.md
-Rows: 897
+Wrote velocity window dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\mm_velocity_window_dataset.csv
+Wrote velocity window summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\mm_velocity_window_summary.md
+Rows: 899
 Scope: historical structure research only
 ```
 
@@ -183,15 +183,15 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/mm_velocity_reading_layer.py`
 - Exit code: `0`
-- Elapsed seconds: `1.56`
+- Elapsed seconds: `1.25`
 
 #### stdout
 
 ```text
-Wrote velocity reading layer dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\mm_velocity_reading_layer.csv
-Wrote velocity reading layer report: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\mm_velocity_reading_layer.md
-Rows: 897
-Latest date: 2026-11-03
+Wrote velocity reading layer dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\mm_velocity_reading_layer.csv
+Wrote velocity reading layer report: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\mm_velocity_reading_layer.md
+Rows: 899
+Latest date: 2026-11-17
 Scope: historical structure research only
 ```
 
@@ -205,14 +205,14 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/mm_weekly_change_layer.py`
 - Exit code: `0`
-- Elapsed seconds: `1.51`
+- Elapsed seconds: `1.21`
 
 #### stdout
 
 ```text
-Wrote weekly change dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\data\processed\mm_weekly_change_dataset.csv
-Wrote weekly change summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\mm_weekly_change_summary.md
-Latest date: 2026-11-03
+Wrote weekly change dataset: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\data\processed\mm_weekly_change_dataset.csv
+Wrote weekly change summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\mm_weekly_change_summary.md
+Latest date: 2026-11-17
 Scope: Historical COT Weekly Change Research only. Not a trading signal.
 ```
 
@@ -226,13 +226,13 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/export_hub_summary.py`
 - Exit code: `0`
-- Elapsed seconds: `1.53`
+- Elapsed seconds: `1.33`
 
 #### stdout
 
 ```text
-Wrote hub summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\ghpr_summary_for_hub.json
-Summary date: 2026-11-03
+Wrote hub summary: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\ghpr_summary_for_hub.json
+Summary date: 2026-11-17
 Scope: historical statistics / research reference only
 ```
 
@@ -246,15 +246,15 @@ N/A
 
 - Command: `C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe src/data_freshness_diagnostics.py --strict`
 - Exit code: `0`
-- Elapsed seconds: `1.38`
+- Elapsed seconds: `1.26`
 
 #### stdout
 
 ```text
-Wrote diagnostics: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\data_freshness_diagnostics.json
-Wrote diagnostics: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261115T000000Z-3f005130\stage\outputs\reports\data_freshness_diagnostics.md
-Overall freshness status: AWAITING_RELEASE
-Expected latest date: 2026-11-03
+Wrote diagnostics: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\data_freshness_diagnostics.json
+Wrote diagnostics: D:\Codex\GHPR_ReadOnly_Diagnosis_20261004\implementation\runtime\runs\20261122T000000Z-cb29287f\stage\outputs\reports\data_freshness_diagnostics.md
+Overall freshness status: OK
+Expected latest date: 2026-11-17
 ```
 
 #### stderr

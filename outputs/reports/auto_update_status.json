@@ -1,37 +1,37 @@
 {
   "schema": "ghpr.auto-update.v1",
-  "run_id": "20261122T000000Z-cb29287f",
+  "run_id": "20261129T000000Z-f09f20be",
   "status": "data_ready",
-  "started_at_utc": "2026-11-22T00:00:00.612017+00:00",
-  "last_success_at_utc": "2026-11-22T00:01:37.465688+00:00",
-  "previous_good_run_id": "20261118T125917Z-3a430bcc",
+  "started_at_utc": "2026-11-29T00:00:00.351648+00:00",
+  "last_success_at_utc": "2026-11-29T00:01:57.073056+00:00",
+  "previous_good_run_id": "20261122T000000Z-cb29287f",
   "error": null,
   "host_dependency": "Windows host on, Administrator logged in, network and existing Git credential manager available",
   "schedule": "Every Sunday at 08:00 Asia/Taipei (Sunday 00:00 UTC); after an offline missed week, catch up on next login; host on and Administrator logged in",
   "scheduler_invocation": true,
   "trigger_reason": "scheduled_slot",
-  "trigger_slot_utc": "2026-11-22T00:00:00+00:00",
+  "trigger_slot_utc": "2026-11-29T00:00:00+00:00",
   "natural_schedule_note": "Verify scheduler-status.json heartbeat, trigger reason, slot and published GitHub commit; startup_catchup is not a later scheduled_slot.",
-  "source_commit": "bbdd6d4b854a83c7d5b3c256c45d5f83093cdb1c",
+  "source_commit": "7eef45058257859162e0e232c6e6e5da08302cec",
   "daily_cache": {
     "restored": true,
-    "source_run_id": "20261118T125917Z-3a430bcc",
-    "sha256": "34934158314c1b673cc3558c9ccc1349a9dd51c14e285317260356120b68d5a0",
-    "ohlc_sha256": "3bfeecb81b1f73c1b2fe0310aaab7774f103c81e68e8defc90f210cfa32c30a2"
+    "source_run_id": "20261122T000000Z-cb29287f",
+    "sha256": "6493734d6ea10e62a899ba6bb809947346f231dedf5bcaf6d4a5ebcbfdc87ace",
+    "ohlc_sha256": "d5f12d54987b0247c2b71393a53a68e1b547636298aec3819fe920d34532fec4"
   },
   "next_week_window": {
     "coverage_mode": "ALL_MASTER_HISTORY",
-    "price_start": "2026-07-19",
-    "today_utc": "2026-11-22",
+    "price_start": "2026-07-26",
+    "today_utc": "2026-11-29",
     "hourly_lookback_limited": false,
     "recent_price_refresh_days": 120,
     "hourly_max_query_days": 729,
     "daily_input": "data/processed/gold_daily_ohlc.csv",
-    "as_of_utc": "2026-11-22T00:00:03.955674+00:00",
+    "as_of_utc": "2026-11-29T00:00:04.169562+00:00",
     "daily_history_check": {
       "master_rows": 899,
       "daily_first_date": "2009-08-18",
-      "daily_latest_date": "2026-11-20",
+      "daily_latest_date": "2026-11-27",
       "first_outcome_week": "2009-09-07"
     }
   },
@@ -40,7 +40,7 @@
     "cftc": {
       "url": "https://www.cftc.gov/dea/newcot/f_disagg.txt",
       "observation_date": "2026-11-17",
-      "fetched_at_utc": "2026-11-22T00:00:08.641525+00:00",
+      "fetched_at_utc": "2026-11-29T00:00:09.971643+00:00",
       "sha256": "5ff2965bb9ef0237df12136aa0e0b3d0643ee8405124a42f1267ad3cd907733a",
       "response_sha256": "d5c0b34846dbf382447ad6f68cbaa0999bcae6ecaed8d421c54ee6610876219c",
       "response_last_modified": "Fri, 20 Nov 2026 20:27:46 GMT",
@@ -51,19 +51,19 @@
     },
     "schema_version": 1,
     "gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1784505600&period2=1795305608&interval=1d",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1784764800&period2=1795910410&interval=1d",
       "symbol": "GC=F",
       "instrument": "COMEX gold futures proxy",
-      "observation_date": "2026-11-20",
-      "fetched_at_utc": "2026-11-22T00:00:09.556550+00:00",
-      "sha256": "6493734d6ea10e62a899ba6bb809947346f231dedf5bcaf6d4a5ebcbfdc87ace",
-      "response_sha256": "d1cacbd8188f5632d8d897ce1b4bab4eeb740c75f3bff5e0b73a465bb1593d76",
-      "ohlc_sha256": "d5f12d54987b0247c2b71393a53a68e1b547636298aec3819fe920d34532fec4",
+      "observation_date": "2026-11-27",
+      "fetched_at_utc": "2026-11-29T00:00:11.465565+00:00",
+      "sha256": "b2260026f63cc63f5cdd462f2aa11483a504878d1e4c728e0a501c16cd80ff41",
+      "response_sha256": "2e38d8f68e4562e172ebbe28ac7260ebd63f7d5223602c1275466a69f8c01321",
+      "ohlc_sha256": "910010bb0ee0e194b69d73a517faa0868de46f4451a61f0b316e9008199d0d48",
       "dataset_mode": "incremental_merge",
       "previous_snapshot": {
-        "sha256": "34934158314c1b673cc3558c9ccc1349a9dd51c14e285317260356120b68d5a0",
-        "ohlc_sha256": "3bfeecb81b1f73c1b2fe0310aaab7774f103c81e68e8defc90f210cfa32c30a2",
-        "metadata_sha256": "fec9d244e0c9fee99479340880a148433679fc7e7527f6f46f70346d7c990f32"
+        "sha256": "6493734d6ea10e62a899ba6bb809947346f231dedf5bcaf6d4a5ebcbfdc87ace",
+        "ohlc_sha256": "d5f12d54987b0247c2b71393a53a68e1b547636298aec3819fe920d34532fec4",
+        "metadata_sha256": "dda027e6acea1ab2eb832504e88324db4e57dd35361a22d4d7a66a83825d63d5"
       },
       "capture_ledger": [
         {
@@ -127,12 +127,19 @@
           "requested_start_utc": "2026-07-20T00:00:00+00:00",
           "requested_end_utc_exclusive": "2026-11-22T00:00:08+00:00",
           "fetched_at_utc": "2026-11-22T00:00:08.791748+00:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1784764800&period2=1795910410&interval=1d",
+          "sha256": "2e38d8f68e4562e172ebbe28ac7260ebd63f7d5223602c1275466a69f8c01321",
+          "requested_start_utc": "2026-07-23T00:00:00+00:00",
+          "requested_end_utc_exclusive": "2026-11-29T00:00:10+00:00",
+          "fetched_at_utc": "2026-11-29T00:00:10.154896+00:00"
         }
       ],
       "response_scope": "latest capture only; merged series is identified by sha256 and ohlc_sha256",
       "raw_retention": "Latest raw response only in this snapshot; capture ledger retains prior hashes and URLs, not prior raw bytes.",
       "refresh_overlap_days": 120,
-      "request_start_date": "2026-07-20",
+      "request_start_date": "2026-07-23",
       "close_quarantined_records": [],
       "coverage_validation": "Known cached dates in the requested overlap must recur; recent invalid bars fail. Absent never-before-seen sessions are not proven present by the four-day freshness limit; downstream week coverage remains explicit.",
       "bar_interval": "1d",

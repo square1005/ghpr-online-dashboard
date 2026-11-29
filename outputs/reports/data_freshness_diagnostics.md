@@ -1,8 +1,8 @@
 # GHPR Data Freshness Diagnostics
 
-- Generated UTC: `2026-11-22T00:01:37.324034+00:00`
+- Generated UTC: `2026-11-29T00:01:56.882292+00:00`
 - Expected latest date: `2026-11-17`
-- Overall freshness status: `OK`
+- Overall freshness status: `AWAITING_RELEASE`
 - Date meaning: Expected/latest dates are dataset report dates, not dashboard refresh timestamps.
 - Scope: Historical statistics / research reference only.
 

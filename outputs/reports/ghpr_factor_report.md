@@ -2,28 +2,28 @@
 
 ## 1. 資料期間
 
-- 資料期間：2009-09-01 至 2026-11-17
+- 資料期間：2009-09-01 至 2026-12-01
 
 ## 2. 資料筆數
 
-- Master weekly rows: 899
+- Master weekly rows: 901
 - Single-factor result rows: 160
 
 ## 3. 缺值狀況
 
 | column | missing_count | missing_pct |
 |---|---:|---:|
-| gold_anomaly_reason | 831 | 92.44% |
-| gold_close_percentile_156w | 51 | 5.67% |
-| swap_net_zscore_156w | 51 | 5.67% |
-| oi_percentile_156w | 51 | 5.67% |
-| gold_close_zscore_156w | 51 | 5.67% |
-| mm_net_percentile_156w | 51 | 5.67% |
-| swap_net_percentile_156w | 51 | 5.67% |
-| producer_net_zscore_156w | 51 | 5.67% |
-| producer_net_percentile_156w | 51 | 5.67% |
-| mm_net_zscore_156w | 51 | 5.67% |
-| oi_zscore_156w | 51 | 5.67% |
+| gold_anomaly_reason | 832 | 92.34% |
+| gold_close_percentile_156w | 51 | 5.66% |
+| swap_net_zscore_156w | 51 | 5.66% |
+| oi_percentile_156w | 51 | 5.66% |
+| gold_close_zscore_156w | 51 | 5.66% |
+| mm_net_percentile_156w | 51 | 5.66% |
+| swap_net_percentile_156w | 51 | 5.66% |
+| producer_net_zscore_156w | 51 | 5.66% |
+| producer_net_percentile_156w | 51 | 5.66% |
+| mm_net_zscore_156w | 51 | 5.66% |
+| oi_zscore_156w | 51 | 5.66% |
 | gold_return_zscore_52w | 26 | 2.89% |
 | gold_return_8w | 8 | 0.89% |
 | gold_return_4w | 4 | 0.44% |
@@ -41,88 +41,88 @@
 - 建議：Keep GC futures for COT/COMEX alignment; use licensed LBMA PM or reliable XAUUSD spot for benchmark-grade v0.2 pricing.
 - v0.1 可保留 GC futures proxy 做籌碼研究；v0.2 若要做正式價格基準或跨市場比較，應新增可切換資料源，優先順序為 licensed LBMA PM，其次 reliable XAUUSD spot，最後才是 GC futures proxy。
 
-- 標記筆數：68
+- 標記筆數：69
 - 標記規則：2025 年以後，符合 `level>=4000`、`level>=5000`、`abs_1w_return>=5pct`、`abs_return_zscore_52w>=2.5`、`level_zscore_156w>=2.5` 任一條件。
 - 異常區間：
   - 2025-02-11 至 2025-02-18
   - 2025-03-18 至 2025-05-13
   - 2025-06-03 至 2025-06-03
   - 2025-09-23 至 2025-10-21
-  - 2025-11-10 至 2026-11-10
+  - 2025-11-10 至 2026-11-24
 
 | date | gold_close | gold_return_1w | gold_return_zscore_52w | reason |
 |---|---:|---:|---:|---|
 | 2026-03-24 | 4402.00 | -12.10% | -3.68 | level>=4000; abs_1w_return>=5pct; abs_return_zscore_52w>=2.5 |
 | 2025-04-15 | 3240.40 | 8.37% | 3.28 | abs_1w_return>=5pct; abs_return_zscore_52w>=2.5; level_zscore_156w>=2.5 |
+| 2026-11-24 | 3561.90 | -7.82% | -2.01 | abs_1w_return>=5pct |
 | 2026-08-11 | 4441.10 | 6.95% | 1.83 | level>=4000; abs_1w_return>=5pct |
 | 2026-01-27 | 5082.60 | 6.65% | 1.94 | level>=4000; level>=5000; abs_1w_return>=5pct; level_zscore_156w>=2.5 |
 | 2026-09-01 | 4396.40 | -6.35% | -1.87 | level>=4000; abs_1w_return>=5pct |
 | 2026-08-25 | 4694.50 | 6.20% | 1.56 | level>=4000; abs_1w_return>=5pct |
 | 2026-03-31 | 4647.60 | 5.58% | 1.34 | level>=4000; abs_1w_return>=5pct |
-| 2025-04-22 | 3419.40 | 5.52% | 1.97 | abs_1w_return>=5pct; level_zscore_156w>=2.5 |
 
 ## 5. 每個因子的 1W / 2W / 4W / 8W 預測力
 
 | factor | horizon | rank_corr | high_low_spread | best_bucket | best_avg | worst_bucket | worst_avg | assessment |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| Managed Money Net Percentile | 1W | 0.188 | 0.20% | 50-60 percentile | 0.59% | 40-50 percentile | -0.31% | 無：暫無穩定單因子預測力 |
-| Managed Money Net Percentile | 2W | 0.188 | 0.49% | 60-70 percentile | 0.91% | 30-40 percentile | -0.28% | 弱：有局部 bucket 現象，但方向不夠穩定 |
-| Managed Money Net Percentile | 4W | 0.309 | 0.88% | 50-60 percentile | 1.66% | 30-40 percentile | -0.18% | 中：有可研究方向，但仍需樣本外驗證 |
+| Managed Money Net Percentile | 1W | 0.333 | 0.20% | 50-60 percentile | 0.59% | 40-50 percentile | -0.31% | 無：暫無穩定單因子預測力 |
+| Managed Money Net Percentile | 2W | 0.188 | 0.49% | 60-70 percentile | 0.91% | 30-40 percentile | -0.42% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Managed Money Net Percentile | 4W | 0.333 | 0.88% | 50-60 percentile | 1.66% | 30-40 percentile | -0.18% | 中：有可研究方向，但仍需樣本外驗證 |
 | Managed Money Net Percentile | 8W | 0.855 | 1.14% | 90-100 percentile | 2.19% | 20-30 percentile | -0.21% | 強：bucket 報酬具明顯單調性與高低分位差 |
-| Producer / Merchant Net Percentile | 1W | -0.188 | 0.03% | 30-40 percentile | 0.49% | 0-10 percentile | -0.08% | 無：暫無穩定單因子預測力 |
-| Producer / Merchant Net Percentile | 2W | -0.248 | -0.25% | 30-40 percentile | 1.30% | 90-100 percentile | -0.20% | 無：暫無穩定單因子預測力 |
-| Producer / Merchant Net Percentile | 4W | -0.273 | -0.57% | 30-40 percentile | 2.06% | 90-100 percentile | -0.31% | 弱：有局部 bucket 現象，但方向不夠穩定 |
-| Producer / Merchant Net Percentile | 8W | -0.309 | -1.10% | 20-30 percentile | 2.85% | 90-100 percentile | -0.20% | 中：有可研究方向，但仍需樣本外驗證 |
-| Swap Net Percentile | 1W | 0.091 | 0.13% | 60-70 percentile | 0.48% | 50-60 percentile | -0.11% | 無：暫無穩定單因子預測力 |
-| Swap Net Percentile | 2W | 0.176 | 0.26% | 20-30 percentile | 0.81% | 30-40 percentile | -0.21% | 無：暫無穩定單因子預測力 |
-| Swap Net Percentile | 4W | 0.273 | 0.53% | 20-30 percentile | 1.23% | 30-40 percentile | -0.18% | 弱：有局部 bucket 現象，但方向不夠穩定 |
-| Swap Net Percentile | 8W | -0.030 | 1.51% | 20-30 percentile | 2.96% | 60-70 percentile | -0.17% | 弱：有局部 bucket 現象，但方向不夠穩定 |
-| Total Open Interest Percentile | 1W | 0.042 | 0.15% | 10-20 percentile | 0.50% | 60-70 percentile | -0.22% | 無：暫無穩定單因子預測力 |
-| Total Open Interest Percentile | 2W | 0.200 | 0.20% | 10-20 percentile | 0.82% | 0-10 percentile | -0.04% | 無：暫無穩定單因子預測力 |
-| Total Open Interest Percentile | 4W | 0.176 | 0.66% | 20-30 percentile | 1.20% | 0-10 percentile | 0.04% | 弱：有局部 bucket 現象，但方向不夠穩定 |
-| Total Open Interest Percentile | 8W | -0.030 | 1.35% | 20-30 percentile | 2.59% | 0-10 percentile | 0.32% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Producer / Merchant Net Percentile | 1W | -0.297 | -0.00% | 30-40 percentile | 0.49% | 90-100 percentile | -0.09% | 無：暫無穩定單因子預測力 |
+| Producer / Merchant Net Percentile | 2W | -0.248 | -0.34% | 30-40 percentile | 1.30% | 90-100 percentile | -0.29% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Producer / Merchant Net Percentile | 4W | -0.273 | -0.67% | 30-40 percentile | 2.06% | 90-100 percentile | -0.42% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Producer / Merchant Net Percentile | 8W | -0.394 | -1.17% | 20-30 percentile | 2.85% | 90-100 percentile | -0.27% | 中：有可研究方向，但仍需樣本外驗證 |
+| Swap Net Percentile | 1W | 0.139 | 0.13% | 60-70 percentile | 0.38% | 50-60 percentile | -0.11% | 無：暫無穩定單因子預測力 |
+| Swap Net Percentile | 2W | 0.188 | 0.26% | 20-30 percentile | 0.81% | 30-40 percentile | -0.21% | 無：暫無穩定單因子預測力 |
+| Swap Net Percentile | 4W | 0.224 | 0.53% | 20-30 percentile | 1.23% | 30-40 percentile | -0.18% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Swap Net Percentile | 8W | 0.055 | 1.51% | 90-100 percentile | 2.92% | 60-70 percentile | -0.17% | 弱：有局部 bucket 現象，但方向不夠穩定 |
+| Total Open Interest Percentile | 1W | 0.091 | 0.13% | 10-20 percentile | 0.50% | 20-30 percentile | -0.31% | 無：暫無穩定單因子預測力 |
+| Total Open Interest Percentile | 2W | 0.297 | 0.20% | 80-90 percentile | 0.74% | 0-10 percentile | -0.04% | 無：暫無穩定單因子預測力 |
+| Total Open Interest Percentile | 4W | 0.358 | 0.66% | 20-30 percentile | 1.20% | 0-10 percentile | 0.04% | 中：有可研究方向，但仍需樣本外驗證 |
+| Total Open Interest Percentile | 8W | 0.115 | 1.35% | 20-30 percentile | 2.59% | 0-10 percentile | 0.32% | 弱：有局部 bucket 現象，但方向不夠穩定 |
 
 ## 6. 樣本外測試：Train 2009-2018 / Test 2019-2026
 
 | factor | horizon | train_rank_corr | test_rank_corr | train_spread | test_spread | train_best | test_best | stability |
 |---|---:|---:|---:|---:|---:|---|---|---|
 | Managed Money Net Percentile | 1W | -0.321 | 0.297 | 0.05% | -0.07% | 20-30 percentile | 70-80 percentile | weak |
-| Managed Money Net Percentile | 2W | -0.297 | 0.479 | 0.07% | 0.36% | 10-20 percentile | 60-70 percentile | weak |
-| Managed Money Net Percentile | 4W | -0.139 | 0.527 | 0.07% | 0.99% | 10-20 percentile | 80-90 percentile | weak |
-| Managed Money Net Percentile | 8W | -0.103 | 0.806 | -0.67% | 1.88% | 0-10 percentile | 80-90 percentile | weak |
-| Producer / Merchant Net Percentile | 1W | 0.176 | -0.721 | 0.27% | -0.49% | 50-60 percentile | 10-20 percentile | weak |
-| Producer / Merchant Net Percentile | 2W | 0.164 | -0.879 | 0.28% | -1.45% | 50-60 percentile | 30-40 percentile | weak |
-| Producer / Merchant Net Percentile | 4W | 0.430 | -0.806 | 0.59% | -3.30% | 50-60 percentile | 10-20 percentile | weak |
-| Producer / Merchant Net Percentile | 8W | 0.333 | -0.842 | -0.22% | -4.52% | 50-60 percentile | 10-20 percentile | weak |
+| Managed Money Net Percentile | 2W | -0.297 | 0.503 | 0.07% | 0.36% | 10-20 percentile | 60-70 percentile | weak |
+| Managed Money Net Percentile | 4W | -0.139 | 0.539 | 0.07% | 0.99% | 10-20 percentile | 80-90 percentile | weak |
+| Managed Money Net Percentile | 8W | -0.103 | 0.782 | -0.67% | 1.88% | 0-10 percentile | 80-90 percentile | weak |
+| Producer / Merchant Net Percentile | 1W | 0.176 | -0.721 | 0.27% | -0.55% | 50-60 percentile | 10-20 percentile | weak |
+| Producer / Merchant Net Percentile | 2W | 0.164 | -0.879 | 0.28% | -1.62% | 50-60 percentile | 30-40 percentile | weak |
+| Producer / Merchant Net Percentile | 4W | 0.430 | -0.806 | 0.59% | -3.50% | 50-60 percentile | 10-20 percentile | weak |
+| Producer / Merchant Net Percentile | 8W | 0.333 | -0.842 | -0.22% | -4.66% | 50-60 percentile | 10-20 percentile | weak |
 | Swap Net Percentile | 1W | 0.697 | -0.188 | 0.43% | -0.01% | 40-50 percentile | 60-70 percentile | weak |
-| Swap Net Percentile | 2W | 0.733 | -0.067 | 0.99% | -0.14% | 90-100 percentile | 20-30 percentile | weak |
-| Swap Net Percentile | 4W | 0.879 | -0.200 | 1.82% | -0.27% | 90-100 percentile | 80-90 percentile | weak |
-| Swap Net Percentile | 8W | 0.758 | -0.079 | 3.53% | 0.06% | 90-100 percentile | 20-30 percentile | weak |
-| Total Open Interest Percentile | 1W | -0.152 | 0.152 | -0.14% | 0.51% | 50-60 percentile | 70-80 percentile | weak |
-| Total Open Interest Percentile | 2W | -0.212 | 0.345 | -0.16% | 0.66% | 50-60 percentile | 80-90 percentile | weak |
-| Total Open Interest Percentile | 4W | -0.224 | 0.442 | 0.14% | 1.42% | 60-70 percentile | 70-80 percentile | weak |
-| Total Open Interest Percentile | 8W | 0.164 | 0.079 | 0.87% | 2.19% | 20-30 percentile | 70-80 percentile | pass |
+| Swap Net Percentile | 2W | 0.733 | -0.091 | 0.99% | -0.14% | 90-100 percentile | 20-30 percentile | weak |
+| Swap Net Percentile | 4W | 0.879 | -0.164 | 1.82% | -0.27% | 90-100 percentile | 80-90 percentile | weak |
+| Swap Net Percentile | 8W | 0.758 | -0.018 | 3.53% | 0.06% | 90-100 percentile | 70-80 percentile | weak |
+| Total Open Interest Percentile | 1W | -0.152 | 0.152 | -0.14% | 0.48% | 50-60 percentile | 70-80 percentile | weak |
+| Total Open Interest Percentile | 2W | -0.212 | 0.418 | -0.16% | 0.66% | 50-60 percentile | 80-90 percentile | weak |
+| Total Open Interest Percentile | 4W | -0.224 | 0.576 | 0.14% | 1.42% | 60-70 percentile | 70-80 percentile | weak |
+| Total Open Interest Percentile | 8W | 0.164 | 0.321 | 0.87% | 2.19% | 20-30 percentile | 70-80 percentile | pass |
 
 ## 7. 牛市 / 熊市 / 震盪 Regime 切分
 
 | regime | factor | horizon | rank_corr | high_low_spread | best_bucket | best_avg | assessment |
 |---|---|---:|---:|---:|---|---:|---|
 | bear | Managed Money Net Percentile | 1W | -0.833 | NA | 0-10 percentile | 1.82% | 無：暫無穩定單因子預測力 |
-| bear | Managed Money Net Percentile | 2W | -0.762 | NA | 0-10 percentile | 3.57% | 無：暫無穩定單因子預測力 |
+| bear | Managed Money Net Percentile | 2W | -0.714 | NA | 0-10 percentile | 3.57% | 無：暫無穩定單因子預測力 |
 | bear | Managed Money Net Percentile | 4W | -0.714 | NA | 10-20 percentile | 9.97% | 無：暫無穩定單因子預測力 |
 | bear | Managed Money Net Percentile | 8W | -0.905 | NA | 0-10 percentile | 12.83% | 無：暫無穩定單因子預測力 |
-| bear | Total Open Interest Percentile | 1W | -0.139 | -1.38% | 10-20 percentile | 4.09% | 無：暫無穩定單因子預測力 |
-| bear | Total Open Interest Percentile | 2W | -0.248 | -4.71% | 70-80 percentile | 5.26% | 無：暫無穩定單因子預測力 |
+| bear | Total Open Interest Percentile | 1W | -0.139 | -1.41% | 10-20 percentile | 4.09% | 無：暫無穩定單因子預測力 |
+| bear | Total Open Interest Percentile | 2W | -0.212 | -4.71% | 70-80 percentile | 5.26% | 無：暫無穩定單因子預測力 |
 | bear | Total Open Interest Percentile | 4W | -0.176 | -8.64% | 80-90 percentile | 10.82% | 無：暫無穩定單因子預測力 |
-| bear | Total Open Interest Percentile | 8W | -0.564 | -10.97% | 20-30 percentile | 10.62% | 中：有可研究方向，但仍需樣本外驗證 |
-| bear | Producer / Merchant Net Percentile | 1W | 0.567 | NA | 90-100 percentile | 1.80% | 無：暫無穩定單因子預測力 |
-| bear | Producer / Merchant Net Percentile | 2W | 0.567 | NA | 90-100 percentile | 3.48% | 無：暫無穩定單因子預測力 |
+| bear | Total Open Interest Percentile | 8W | -0.527 | -10.97% | 20-30 percentile | 10.62% | 中：有可研究方向，但仍需樣本外驗證 |
+| bear | Producer / Merchant Net Percentile | 1W | 0.567 | NA | 90-100 percentile | 1.70% | 無：暫無穩定單因子預測力 |
+| bear | Producer / Merchant Net Percentile | 2W | 0.567 | NA | 90-100 percentile | 3.22% | 無：暫無穩定單因子預測力 |
 | bear | Producer / Merchant Net Percentile | 4W | 0.633 | NA | 80-90 percentile | 12.81% | 無：暫無穩定單因子預測力 |
-| bear | Producer / Merchant Net Percentile | 8W | 0.483 | NA | 80-90 percentile | 17.68% | 無：暫無穩定單因子預測力 |
-| bear | Swap Net Percentile | 1W | 0.770 | 4.40% | 90-100 percentile | 2.60% | 強：bucket 報酬具明顯單調性與高低分位差 |
-| bear | Swap Net Percentile | 2W | 0.770 | 9.55% | 80-90 percentile | 5.76% | 強：bucket 報酬具明顯單調性與高低分位差 |
+| bear | Producer / Merchant Net Percentile | 8W | 0.483 | NA | 80-90 percentile | 16.20% | 無：暫無穩定單因子預測力 |
+| bear | Swap Net Percentile | 1W | 0.721 | 4.40% | 90-100 percentile | 2.60% | 強：bucket 報酬具明顯單調性與高低分位差 |
+| bear | Swap Net Percentile | 2W | 0.721 | 9.55% | 80-90 percentile | 5.76% | 強：bucket 報酬具明顯單調性與高低分位差 |
 | bear | Swap Net Percentile | 4W | 0.891 | 17.45% | 90-100 percentile | 10.79% | 強：bucket 報酬具明顯單調性與高低分位差 |
-| bear | Swap Net Percentile | 8W | 0.915 | 31.65% | 90-100 percentile | 24.04% | 強：bucket 報酬具明顯單調性與高低分位差 |
+| bear | Swap Net Percentile | 8W | 0.891 | 31.65% | 90-100 percentile | 24.04% | 強：bucket 報酬具明顯單調性與高低分位差 |
 | bull | Managed Money Net Percentile | 1W | 0.394 | 0.04% | 60-70 percentile | 0.99% | 無：暫無穩定單因子預測力 |
 | bull | Managed Money Net Percentile | 2W | 0.576 | 0.88% | 60-70 percentile | 1.89% | 中：有可研究方向，但仍需樣本外驗證 |
 | bull | Managed Money Net Percentile | 4W | 0.564 | -0.02% | 60-70 percentile | 2.97% | 無：暫無穩定單因子預測力 |
@@ -163,12 +163,12 @@
 | factor | horizon | bucket | count | avg_forward_return | median_forward_return | win_rate |
 |---|---:|---|---:|---:|---:|---:|
 | Managed Money Net Percentile | 1W | 0-10 percentile | 166 | 0.13% | 0.18% | 55.42% |
-| Managed Money Net Percentile | 1W | 10-20 percentile | 70 | 0.11% | 0.24% | 57.14% |
-| Managed Money Net Percentile | 1W | 20-30 percentile | 87 | 0.38% | 0.38% | 57.47% |
+| Managed Money Net Percentile | 1W | 10-20 percentile | 71 | 0.14% | 0.27% | 57.75% |
+| Managed Money Net Percentile | 1W | 20-30 percentile | 88 | 0.28% | 0.37% | 56.82% |
 | Managed Money Net Percentile | 1W | 50-60 percentile | 66 | 0.59% | 0.59% | 63.64% |
 | Managed Money Net Percentile | 1W | 70-80 percentile | 46 | 0.46% | 0.72% | 60.87% |
 | Managed Money Net Percentile | 2W | 10-20 percentile | 70 | 0.73% | 0.58% | 60.00% |
-| Managed Money Net Percentile | 2W | 20-30 percentile | 87 | 0.29% | 0.61% | 57.47% |
+| Managed Money Net Percentile | 2W | 20-30 percentile | 88 | 0.21% | 0.58% | 56.82% |
 | Managed Money Net Percentile | 2W | 50-60 percentile | 66 | 0.88% | 0.83% | 60.61% |
 | Managed Money Net Percentile | 2W | 60-70 percentile | 65 | 0.91% | 0.35% | 61.54% |
 | Managed Money Net Percentile | 4W | 0-10 percentile | 166 | 0.31% | 0.36% | 56.02% |
@@ -184,7 +184,7 @@
 | Total Open Interest Percentile | 1W | 50-60 percentile | 54 | 0.41% | 0.42% | 61.11% |
 | Total Open Interest Percentile | 1W | 80-90 percentile | 62 | 0.32% | 0.62% | 58.06% |
 | Total Open Interest Percentile | 1W | 90-100 percentile | 98 | 0.15% | 0.25% | 56.12% |
-| Total Open Interest Percentile | 2W | 10-20 percentile | 80 | 0.82% | 0.50% | 57.50% |
+| Total Open Interest Percentile | 2W | 10-20 percentile | 81 | 0.66% | 0.48% | 56.79% |
 | Total Open Interest Percentile | 2W | 50-60 percentile | 54 | 0.64% | 0.31% | 57.41% |
 | Total Open Interest Percentile | 2W | 70-80 percentile | 73 | 0.44% | 0.11% | 56.16% |
 | Total Open Interest Percentile | 2W | 80-90 percentile | 62 | 0.74% | 0.54% | 58.06% |
@@ -192,7 +192,7 @@
 | Total Open Interest Percentile | 4W | 30-40 percentile | 90 | 0.08% | 0.58% | 55.56% |
 | Total Open Interest Percentile | 4W | 70-80 percentile | 73 | 0.97% | 0.56% | 56.16% |
 | Total Open Interest Percentile | 4W | 90-100 percentile | 98 | 0.70% | 0.56% | 62.24% |
-| Total Open Interest Percentile | 8W | 10-20 percentile | 74 | 1.96% | 2.21% | 63.51% |
+| Total Open Interest Percentile | 8W | 10-20 percentile | 76 | 1.54% | 2.06% | 61.84% |
 | Total Open Interest Percentile | 8W | 20-30 percentile | 76 | 2.59% | 0.45% | 55.26% |
 | Total Open Interest Percentile | 8W | 50-60 percentile | 54 | 1.89% | 1.85% | 62.96% |
 | Total Open Interest Percentile | 8W | 70-80 percentile | 73 | 2.21% | 1.38% | 60.27% |
@@ -221,20 +221,19 @@
 | Producer / Merchant Net Percentile | 8W | 40-50 percentile | 69 | 1.81% | 0.81% | 55.07% |
 | Producer / Merchant Net Percentile | 8W | 50-60 percentile | 67 | 2.78% | 2.16% | 58.21% |
 | Producer / Merchant Net Percentile | 8W | 60-70 percentile | 87 | 2.02% | 2.61% | 56.32% |
-| Producer / Merchant Net Percentile | 8W | 80-90 percentile | 99 | 1.36% | 0.94% | 57.58% |
+| Producer / Merchant Net Percentile | 8W | 80-90 percentile | 100 | 1.20% | 0.87% | 57.00% |
 | Swap Net Percentile | 1W | 0-10 percentile | 151 | 0.20% | 0.32% | 55.63% |
 | Swap Net Percentile | 1W | 20-30 percentile | 76 | 0.20% | 0.30% | 55.26% |
 | Swap Net Percentile | 1W | 40-50 percentile | 60 | 0.10% | 0.27% | 55.00% |
-| Swap Net Percentile | 1W | 60-70 percentile | 79 | 0.48% | 0.30% | 59.49% |
+| Swap Net Percentile | 1W | 60-70 percentile | 80 | 0.38% | 0.24% | 58.75% |
 | Swap Net Percentile | 1W | 70-80 percentile | 57 | 0.14% | 0.41% | 59.65% |
 | Swap Net Percentile | 1W | 90-100 percentile | 113 | 0.33% | 0.25% | 60.18% |
 | Swap Net Percentile | 2W | 50-60 percentile | 94 | 0.13% | 0.36% | 56.38% |
-| Swap Net Percentile | 2W | 60-70 percentile | 79 | 0.67% | 0.58% | 62.03% |
+| Swap Net Percentile | 2W | 60-70 percentile | 80 | 0.58% | 0.56% | 61.25% |
 | Swap Net Percentile | 2W | 90-100 percentile | 113 | 0.60% | 0.62% | 61.95% |
 | Swap Net Percentile | 4W | 80-90 percentile | 67 | 1.10% | 0.44% | 56.72% |
 | Swap Net Percentile | 4W | 90-100 percentile | 113 | 1.12% | 1.64% | 68.14% |
 | Swap Net Percentile | 8W | 0-10 percentile | 151 | 1.42% | 1.23% | 55.63% |
-| Swap Net Percentile | 8W | 20-30 percentile | 73 | 2.96% | 1.53% | 56.16% |
 | Swap Net Percentile | 8W | 70-80 percentile | 57 | 0.93% | 0.30% | 56.14% |
 | Swap Net Percentile | 8W | 90-100 percentile | 113 | 2.92% | 2.38% | 64.60% |
 
@@ -249,14 +248,13 @@
 
 ## 10. 目前沒有參考價值的因子
 
-- Swap Net Percentile：目前沒有穩定單因子參考價值。最大 |rank_corr|=0.273，最大 |90-100 vs 0-10 spread|=1.51%。
-- Total Open Interest Percentile：目前沒有穩定單因子參考價值。最大 |rank_corr|=0.200，最大 |90-100 vs 0-10 spread|=1.35%。
+- Swap Net Percentile：目前沒有穩定單因子參考價值。最大 |rank_corr|=0.224，最大 |90-100 vs 0-10 spread|=1.51%。
 
 ## 11. 是否建議進入 v0.2 綜合指數階段
 
 - 建議進入 v0.2 綜合指數的研究階段，但只做 research prototype，不建議直接交易化。
-- v0.2 初版候選因子：Managed Money Net Percentile, Producer / Merchant Net Percentile。
-- 暫不納入或僅作觀察因子：Swap Net Percentile, Total Open Interest Percentile。
+- v0.2 初版候選因子：Managed Money Net Percentile, Producer / Merchant Net Percentile, Total Open Interest Percentile。
+- 暫不納入或僅作觀察因子：Swap Net Percentile。
 - v0.2 應加入樣本外驗證、走勢 regime 切分、訊號冷卻期與風險調整後報酬，再決定是否形成綜合指數。
 
 ## 判定規則

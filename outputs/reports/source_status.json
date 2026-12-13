@@ -1,11 +1,11 @@
 {
   "cftc": {
     "url": "https://www.cftc.gov/dea/newcot/f_disagg.txt",
-    "observation_date": "2026-12-01",
-    "fetched_at_utc": "2026-12-06T00:00:07.881801+00:00",
-    "sha256": "ef66e7e58225afa3d683e73fa45a548fd55e86e29e36ea595deebb7948916849",
-    "response_sha256": "112fc15bf492e2560835329f86231c30f0c9c208075968d2bd33f42fa469c05e",
-    "response_last_modified": "Fri, 04 Dec 2026 20:27:47 GMT",
+    "observation_date": "2026-12-08",
+    "fetched_at_utc": "2026-12-13T00:00:09.888505+00:00",
+    "sha256": "121b24b35eff37cc06058cfb5e0a78c39cfb67ca27ebdf409c2858e030edd72a",
+    "response_sha256": "0e9ecc54b72dd2a777b62e2d5970ca30bb176265d8e26eb05b95225afc88d9e2",
+    "response_last_modified": "Fri, 11 Dec 2026 20:27:02 GMT",
     "actual_publication_at_utc": null,
     "publication_time_note": "Fetch time and HTTP Last-Modified are not verified actual publication time.",
     "report_type": "Disaggregated Futures Only",
@@ -13,19 +13,19 @@
   },
   "schema_version": 1,
   "gold": {
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785369600&period2=1796515208&interval=1d",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785974400&period2=1797120010&interval=1d",
     "symbol": "GC=F",
     "instrument": "COMEX gold futures proxy",
-    "observation_date": "2026-12-04",
-    "fetched_at_utc": "2026-12-06T00:00:09.207600+00:00",
-    "sha256": "b673437b6bc3f4a9031fc630eed75a8afffe106e05c38605efdac09836ca967f",
-    "response_sha256": "d18e883ff65e04cf895d61967e1085f19b03f609ae44c03218156c50537ee880",
-    "ohlc_sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061",
+    "observation_date": "2026-12-11",
+    "fetched_at_utc": "2026-12-13T00:00:10.863486+00:00",
+    "sha256": "8da68ef2535a311c5ec263220845df241fc3112b8388514e786ecee52a738fde",
+    "response_sha256": "2db3b1e5a97c515e572f408d38f92b021788b5f4b86be40453a2ec21cb9cae1c",
+    "ohlc_sha256": "f53b2325a3b90a00699641fbb89ba7115617b89044f4848aaa068e04e66f6b3e",
     "dataset_mode": "incremental_merge",
     "previous_snapshot": {
-      "sha256": "b2260026f63cc63f5cdd462f2aa11483a504878d1e4c728e0a501c16cd80ff41",
-      "ohlc_sha256": "910010bb0ee0e194b69d73a517faa0868de46f4451a61f0b316e9008199d0d48",
-      "metadata_sha256": "17f2eff6638a13d2339c9f9412fb79ed2716cb635412e3837485aa52bf1ffb6b"
+      "sha256": "b673437b6bc3f4a9031fc630eed75a8afffe106e05c38605efdac09836ca967f",
+      "ohlc_sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061",
+      "metadata_sha256": "4a1b1881c7d9b4ab702b33666319d3ed7cb1f2de74cffb28d8a4e5ab860781df"
     },
     "capture_ledger": [
       {
@@ -103,12 +103,19 @@
         "requested_start_utc": "2026-07-30T00:00:00+00:00",
         "requested_end_utc_exclusive": "2026-12-06T00:00:08+00:00",
         "fetched_at_utc": "2026-12-06T00:00:08.054150+00:00"
+      },
+      {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785974400&period2=1797120010&interval=1d",
+        "sha256": "2db3b1e5a97c515e572f408d38f92b021788b5f4b86be40453a2ec21cb9cae1c",
+        "requested_start_utc": "2026-08-06T00:00:00+00:00",
+        "requested_end_utc_exclusive": "2026-12-13T00:00:10+00:00",
+        "fetched_at_utc": "2026-12-13T00:00:10.018395+00:00"
       }
     ],
     "response_scope": "latest capture only; merged series is identified by sha256 and ohlc_sha256",
     "raw_retention": "Latest raw response only in this snapshot; capture ledger retains prior hashes and URLs, not prior raw bytes.",
     "refresh_overlap_days": 120,
-    "request_start_date": "2026-07-30",
+    "request_start_date": "2026-08-06",
     "close_quarantined_records": [],
     "coverage_validation": "Known cached dates in the requested overlap must recur; recent invalid bars fail. Absent never-before-seen sessions are not proven present by the four-day freshness limit; downstream week coverage remains explicit.",
     "bar_interval": "1d",

@@ -6,20 +6,20 @@ Historical COT Weekly Change Research only. Not a trading signal. Not financial 
 
 - Source: `data/processed/ghpr_master_weekly.csv`
 - Output: `data/processed/mm_weekly_change_dataset.csv`
-- Data period: `2009-09-01` to `2026-12-01`
-- Rows: `901`
+- Data period: `2009-09-01` to `2026-12-08`
+- Rows: `902`
 
 ## Latest Weekly Change
 
-- Latest date: `2026-12-01`
-- Previous date: `2026-11-24`
-- MM Long: `120,824`
-- MM Short: `28,530`
-- MM Net: `92,294`
-- Long 1W change: `-2,058` (-1.67%)
-- Short 1W change: `7,059` (32.88%)
-- Net 1W change: `-9,117` (-8.99%)
-- Weekly structure state: `LONG_LIQUIDATION_SHORT_BUILDING`
+- Latest date: `2026-12-08`
+- Previous date: `2026-12-01`
+- MM Long: `124,338`
+- MM Short: `25,487`
+- MM Net: `98,851`
+- Long 1W change: `3,514` (2.91%)
+- Short 1W change: `-3,043` (-10.67%)
+- Net 1W change: `6,557` (7.10%)
+- Weekly structure state: `LONG_BUILDING_SHORT_COVERING`
 
 ## Classification Rules
 
@@ -36,7 +36,7 @@ Historical COT Weekly Change Research only. Not a trading signal. Not financial 
 | State | Count |
 | --- | ---: |
 | `LONG_LIQUIDATION_SHORT_BUILDING` | 300 |
-| `LONG_BUILDING_SHORT_COVERING` | 279 |
+| `LONG_BUILDING_SHORT_COVERING` | 280 |
 | `LONG_BUILDING_SHORT_BUILDING` | 173 |
 | `LONG_LIQUIDATION_SHORT_COVERING` | 148 |
 | `NEUTRAL` | 1 |

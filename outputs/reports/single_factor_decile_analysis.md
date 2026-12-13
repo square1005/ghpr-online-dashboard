@@ -10,7 +10,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
-| 0-10 percentile | 166 | 0.13% | 0.18% | 55.42% | -12.57% |
+| 0-10 percentile | 167 | 0.16% | 0.18% | 55.69% | -12.57% |
 | 10-20 percentile | 71 | 0.14% | 0.27% | 57.75% | -4.46% |
 | 20-30 percentile | 88 | 0.28% | 0.37% | 56.82% | -7.82% |
 | 30-40 percentile | 81 | -0.11% | 0.20% | 55.56% | -12.10% |
@@ -26,7 +26,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
 | 0-10 percentile | 166 | 0.15% | 0.34% | 52.41% | -12.57% |
-| 10-20 percentile | 70 | 0.73% | 0.58% | 60.00% | -5.35% |
+| 10-20 percentile | 71 | 0.81% | 0.62% | 60.56% | -5.35% |
 | 20-30 percentile | 88 | 0.21% | 0.58% | 56.82% | -16.03% |
 | 30-40 percentile | 81 | -0.42% | -0.11% | 48.15% | -12.10% |
 | 40-50 percentile | 97 | -0.14% | -0.44% | 45.36% | -7.25% |
@@ -43,7 +43,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 0-10 percentile | 166 | 0.31% | 0.36% | 56.02% | -13.93% |
 | 10-20 percentile | 70 | 1.47% | 1.88% | 62.86% | -7.05% |
 | 20-30 percentile | 87 | -0.09% | -0.23% | 48.28% | -16.03% |
-| 30-40 percentile | 80 | -0.18% | -0.37% | 45.00% | -12.10% |
+| 30-40 percentile | 81 | -0.25% | -0.37% | 44.44% | -12.10% |
 | 40-50 percentile | 97 | 0.10% | -0.12% | 48.45% | -13.65% |
 | 50-60 percentile | 66 | 1.66% | 0.85% | 54.55% | -6.90% |
 | 60-70 percentile | 65 | 0.88% | 0.23% | 53.85% | -7.70% |
@@ -57,7 +57,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 |---|---:|---:|---:|---:|---:|
 | 0-10 percentile | 166 | 1.05% | 0.54% | 54.22% | -14.18% |
 | 10-20 percentile | 70 | 0.90% | -0.44% | 47.14% | -11.35% |
-| 20-30 percentile | 83 | -0.21% | -0.44% | 48.19% | -16.03% |
+| 20-30 percentile | 84 | -0.32% | -0.47% | 47.62% | -16.03% |
 | 30-40 percentile | 80 | 0.44% | -0.70% | 45.00% | -14.93% |
 | 40-50 percentile | 97 | 1.27% | 0.07% | 50.52% | -16.03% |
 | 50-60 percentile | 66 | 1.68% | 1.99% | 59.09% | -13.65% |
@@ -81,7 +81,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 60-70 percentile | 87 | 0.33% | 0.26% | 57.47% | -5.56% |
 | 70-80 percentile | 63 | 0.07% | 0.08% | 50.79% | -6.35% |
 | 80-90 percentile | 100 | 0.07% | 0.20% | 58.00% | -4.54% |
-| 90-100 percentile | 189 | -0.09% | -0.20% | 48.68% | -12.57% |
+| 90-100 percentile | 190 | -0.06% | -0.14% | 48.95% | -12.57% |
 
 ### Forward 2W
 
@@ -96,7 +96,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 60-70 percentile | 87 | 0.58% | 0.11% | 54.02% | -5.96% |
 | 70-80 percentile | 63 | 0.32% | 0.26% | 55.56% | -6.35% |
 | 80-90 percentile | 100 | 0.20% | -0.11% | 47.00% | -6.31% |
-| 90-100 percentile | 188 | -0.29% | -0.11% | 48.94% | -16.03% |
+| 90-100 percentile | 189 | -0.25% | -0.07% | 49.21% | -16.03% |
 
 ### Forward 4W
 
@@ -111,7 +111,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 60-70 percentile | 87 | 0.84% | 0.78% | 56.32% | -7.74% |
 | 70-80 percentile | 63 | 0.43% | 0.62% | 53.97% | -7.70% |
 | 80-90 percentile | 100 | 0.70% | 0.22% | 52.00% | -7.72% |
-| 90-100 percentile | 186 | -0.42% | -0.35% | 47.85% | -16.03% |
+| 90-100 percentile | 187 | -0.45% | -0.37% | 47.59% | -16.03% |
 
 ### Forward 8W
 
@@ -126,7 +126,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 60-70 percentile | 87 | 2.02% | 2.61% | 56.32% | -16.03% |
 | 70-80 percentile | 63 | 0.03% | -0.68% | 42.86% | -11.76% |
 | 80-90 percentile | 100 | 1.20% | 0.87% | 57.00% | -14.93% |
-| 90-100 percentile | 182 | -0.27% | -0.17% | 48.90% | -16.03% |
+| 90-100 percentile | 183 | -0.32% | -0.26% | 48.63% | -16.03% |
 
 ## swap_net_percentile_156w
 
@@ -142,7 +142,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 50-60 percentile | 94 | -0.11% | 0.00% | 50.00% | -12.10% |
 | 60-70 percentile | 80 | 0.38% | 0.24% | 58.75% | -7.82% |
 | 70-80 percentile | 57 | 0.14% | 0.41% | 59.65% | -6.72% |
-| 80-90 percentile | 68 | 0.12% | 0.13% | 50.00% | -4.08% |
+| 80-90 percentile | 69 | 0.18% | 0.27% | 50.72% | -4.08% |
 | 90-100 percentile | 113 | 0.33% | 0.25% | 60.18% | -8.64% |
 
 ### Forward 2W
@@ -157,7 +157,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 50-60 percentile | 94 | 0.13% | 0.36% | 56.38% | -16.03% |
 | 60-70 percentile | 80 | 0.58% | 0.56% | 61.25% | -7.82% |
 | 70-80 percentile | 57 | -0.18% | 0.06% | 50.88% | -9.00% |
-| 80-90 percentile | 67 | 0.53% | -0.06% | 49.25% | -6.47% |
+| 80-90 percentile | 68 | 0.62% | 0.02% | 50.00% | -6.47% |
 | 90-100 percentile | 113 | 0.60% | 0.62% | 61.95% | -10.62% |
 
 ### Forward 4W
@@ -168,7 +168,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | 10-20 percentile | 79 | 0.53% | 0.24% | 51.90% | -8.31% |
 | 20-30 percentile | 76 | 1.23% | 0.65% | 52.63% | -8.92% |
 | 30-40 percentile | 71 | -0.18% | -0.73% | 46.48% | -13.93% |
-| 40-50 percentile | 59 | 0.46% | -0.12% | 49.15% | -12.58% |
+| 40-50 percentile | 60 | 0.35% | -0.12% | 48.33% | -12.58% |
 | 50-60 percentile | 94 | 0.20% | 0.30% | 52.13% | -16.03% |
 | 60-70 percentile | 79 | 0.41% | 0.03% | 50.63% | -10.99% |
 | 70-80 percentile | 57 | 0.61% | -0.17% | 49.12% | -9.69% |
@@ -181,7 +181,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 |---|---:|---:|---:|---:|---:|
 | 0-10 percentile | 151 | 1.42% | 1.23% | 55.63% | -11.76% |
 | 10-20 percentile | 79 | 0.83% | -0.54% | 48.10% | -12.04% |
-| 20-30 percentile | 75 | 2.51% | 1.20% | 54.67% | -14.93% |
+| 20-30 percentile | 76 | 2.35% | 1.07% | 53.95% | -14.93% |
 | 30-40 percentile | 70 | 0.71% | 0.19% | 50.00% | -16.03% |
 | 40-50 percentile | 58 | 0.61% | 0.14% | 51.72% | -13.83% |
 | 50-60 percentile | 93 | 0.67% | 0.44% | 54.84% | -16.03% |
@@ -196,7 +196,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
-| 0-10 percentile | 160 | 0.01% | 0.10% | 51.25% | -12.57% |
+| 0-10 percentile | 161 | 0.04% | 0.13% | 51.55% | -12.57% |
 | 10-20 percentile | 81 | 0.50% | 0.62% | 61.73% | -4.46% |
 | 20-30 percentile | 77 | -0.31% | 0.18% | 54.55% | -8.64% |
 | 30-40 percentile | 90 | 0.27% | 0.21% | 53.33% | -4.54% |
@@ -211,7 +211,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
-| 0-10 percentile | 159 | -0.04% | 0.19% | 50.94% | -16.03% |
+| 0-10 percentile | 160 | 0.01% | 0.19% | 51.25% | -16.03% |
 | 10-20 percentile | 81 | 0.66% | 0.48% | 56.79% | -11.62% |
 | 20-30 percentile | 77 | 0.18% | 0.17% | 51.95% | -10.62% |
 | 30-40 percentile | 90 | 0.22% | 0.07% | 52.22% | -6.18% |
@@ -227,7 +227,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
 | 0-10 percentile | 159 | 0.04% | 0.08% | 50.94% | -16.03% |
-| 10-20 percentile | 80 | 0.67% | 0.51% | 52.50% | -13.10% |
+| 10-20 percentile | 81 | 0.59% | 0.38% | 51.85% | -13.10% |
 | 20-30 percentile | 76 | 1.20% | 1.07% | 59.21% | -10.62% |
 | 30-40 percentile | 90 | 0.08% | 0.58% | 55.56% | -13.93% |
 | 40-50 percentile | 75 | 0.38% | -0.61% | 41.33% | -11.61% |
@@ -242,7 +242,7 @@ Forward returns are based on `gold_close`. `max_drawdown_after_signal` is the wo
 | percentile_bucket | count | avg_forward_return | median_forward_return | win_rate | max_drawdown_after_signal |
 |---|---:|---:|---:|---:|---:|
 | 0-10 percentile | 159 | 0.32% | -0.19% | 48.43% | -16.03% |
-| 10-20 percentile | 76 | 1.54% | 2.06% | 61.84% | -14.93% |
+| 10-20 percentile | 77 | 1.40% | 1.98% | 61.04% | -14.93% |
 | 20-30 percentile | 76 | 2.59% | 0.45% | 55.26% | -14.14% |
 | 30-40 percentile | 90 | 1.26% | 0.33% | 53.33% | -14.18% |
 | 40-50 percentile | 75 | 1.14% | 0.29% | 52.00% | -13.65% |

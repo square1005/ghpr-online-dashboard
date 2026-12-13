@@ -4,12 +4,12 @@ This report is Historical Lifecycle Research only. It does not create execution 
 
 ## Executive Summary
 
-- Data period: `2009-09-01` to `2026-12-01`.
-- Latest date: `2026-12-01`.
-- Latest MM percentile: `9.62%`.
+- Data period: `2009-09-01` to `2026-12-08`.
+- Latest date: `2026-12-08`.
+- Latest MM percentile: `17.95%`.
 - Latest MM lifecycle state: `MM_RESET`.
-- Latest MM velocity 8W: `-23.08%`.
-- Latest MM acceleration 8W: `5.77%`.
+- Latest MM velocity 8W: `-8.97%`.
+- Latest MM acceleration 8W: `26.28%`.
 - Strongest velocity window summary: `mm_velocity_8w average absolute rank correlation 0.186`.
 - State outcome note: MM_CROWDED_EXPANSION has the largest absolute 8W median following return (6.16%) in this sample.
 - Lead-lag note: The strongest positive-lag row suggests MM lifecycle features have some historical lead-lag context, but it should be treated as sample evidence rather than a forecast.
@@ -46,33 +46,33 @@ The latest state is `MM_RESET`. This is a historical positioning label based on 
 
 ### 8. What does the current MM Velocity imply?
 
-Latest 8W velocity is `-23.08%`. It describes recent positioning movement only; it does not independently determine market direction.
+Latest 8W velocity is `-8.97%`. It describes recent positioning movement only; it does not independently determine market direction.
 
 ### 9. What does the current MM Acceleration imply?
 
-Latest 8W acceleration is `5.77%`. It describes whether the positioning movement is speeding up or slowing down.
+Latest 8W acceleration is `26.28%`. It describes whether the positioning movement is speeding up or slowing down.
 
 ### 10. Which historical MM trajectories are most similar now?
 
 | window   | historical_start_date   | historical_end_date   |   similarity_score |   historical_gold_return_1w |   historical_gold_return_2w |   historical_gold_return_4w |   historical_gold_return_8w |
 |:---------|:------------------------|:----------------------|-------------------:|----------------------------:|----------------------------:|----------------------------:|----------------------------:|
-| 8W       | 2012-10-23              | 2012-12-18            |            94.2481 |                 -0.0226554  |                 -0.0146955  |                 -0.0311629  |                  -0.0227127 |
-| 8W       | 2019-02-19              | 2019-04-16            |            92.0288 |                 -0.0237054  |                 -0.0134884  |                 -0.0248276  |                  -0.0503694 |
-| 8W       | 2012-12-18              | 2013-02-12            |            90.1961 |                 -0.0141713  |                 -0.00722587 |                 -0.0206131  |                  -0.0124588 |
-| 8W       | 2010-11-02              | 2010-12-28            |            89.769  |                  0.0122461  |                  0.00113991 |                  0.0145848  |                   0.0359775 |
-| 8W       | 2013-09-24              | 2013-11-19            |            87.2189 |                  0.00180949 |                 -0.0264526  |                 -0.0514711  |                  -0.0323708 |
-| 8W       | 2018-05-08              | 2018-07-03            |            87.1902 |                 -0.00397899 |                 -0.0188147  |                 -0.0353757  |                  -0.0460366 |
-| 8W       | 2018-04-24              | 2018-06-19            |            86.9623 |                 -0.0150568  |                 -0.0168786  |                 -0.0124642  |                  -0.0419108 |
-| 8W       | 2010-10-26              | 2010-12-21            |            86.8999 |                 -0.0109718  |                 -0.0142726  |                  0.00776766 |                   0.0375186 |
-| 8W       | 2022-05-03              | 2022-06-28            |            86.481  |                 -0.00957151 |                  0.00424591 |                 -0.0116677  |                  -0.0264087 |
-| 8W       | 2021-07-27              | 2021-09-21            |            86.4414 |                 -0.0159925  |                 -0.0112872  |                 -0.0167542  |                  -0.0120014 |
+| 8W       | 2012-10-30              | 2012-12-24            |            92.7692 |                 -0.00652892 |                 -0.0290364  |                 -0.0479853  |                 -0.0305687  |
+| 8W       | 2012-01-31              | 2012-03-27            |            92.418  |                  0.0231372  |                 -0.00525471 |                 -0.0571908  |                 -0.0304983  |
+| 8W       | 2019-02-26              | 2019-04-23            |            90.8947 |                 -0.00259306 |                 -0.026237   |                 -0.0342388  |                 -0.04211    |
+| 8W       | 2013-10-01              | 2013-11-26            |            89.2718 |                 -0.0251296  |                 -0.0233656  |                 -0.0771632  |                 -0.0346812  |
+| 8W       | 2023-08-22              | 2023-10-17            |            88.8457 |                  0.0322081  |                  0.0511539  |                 -0.00921329 |                  0.00503632 |
+| 8W       | 2012-12-24              | 2013-02-19            |            88.7978 |                 -0.0273549  |                 -0.0411385  |                 -0.0526938  |                 -0.0331605  |
+| 8W       | 2013-10-08              | 2013-12-03            |            88.0953 |                 -0.0158692  |                 -0.0406     |                 -0.0659786  |                 -0.0774052  |
+| 8W       | 2010-11-09              | 2011-01-04            |            87.7812 |                 -0.0190008  |                 -0.00698743 |                 -0.0211603  |                 -0.0222018  |
+| 8W       | 2018-05-15              | 2018-07-10            |            87.2607 |                  0.00175781 |                 -0.00222818 |                 -0.0318894  |                 -0.0272325  |
+| 8W       | 2014-04-22              | 2014-06-17            |            87.2578 |                  0.00944587 |                  0.0220203  |                 -0.017613   |                 -0.00694989 |
 
 ### 11. What happened after the most similar historical trajectories?
 
-- 1W: avg `-1.06%`, median `-1.46%`, win rate `20.00%`.
-- 2W: avg `-1.51%`, median `-1.45%`, win rate `10.00%`.
-- 4W: avg `-2.31%`, median `-2.33%`, win rate `15.00%`.
-- 8W: avg `-2.32%`, median `-3.04%`, win rate `15.00%`.
+- 1W: avg `-0.32%`, median `-0.29%`, win rate `45.00%`.
+- 2W: avg `-1.16%`, median `-0.85%`, win rate `20.00%`.
+- 4W: avg `-3.89%`, median `-4.15%`, win rate `5.00%`.
+- 8W: avg `-3.34%`, median `-3.20%`, win rate `10.00%`.
 
 ### 12. Should this replace MM Percentile in the Dashboard?
 
@@ -86,7 +86,7 @@ Yes, as a research page and monitoring layer. The lifecycle state, velocity, acc
 
 | mm_lifecycle_state   |   count |   avg_forward_return_1w |   median_forward_return_1w |   win_rate_1w |   avg_forward_return_2w |   median_forward_return_2w |   win_rate_2w |   avg_forward_return_4w |   median_forward_return_4w |   win_rate_4w |   avg_forward_return_8w |   median_forward_return_8w |   win_rate_8w |   best_return_8w |   worst_return_8w |
 |:---------------------|--------:|------------------------:|---------------------------:|--------------:|------------------------:|---------------------------:|--------------:|------------------------:|---------------------------:|--------------:|------------------------:|---------------------------:|--------------:|-----------------:|------------------:|
-| MM_RESET             |     216 |             -0.0066268  |                -0.0067384  |      0.356481 |             -0.0125469  |               -0.0117402   |      0.305556 |             -0.0217838  |                -0.0208816  |      0.240741 |              -0.0351378 |               -0.0354506   |      0.138889 |         0.180106 |        -0.14781   |
+| MM_RESET             |     217 |             -0.00638107 |                -0.00652892 |      0.359447 |             -0.0121848  |               -0.011684    |      0.308756 |             -0.02195    |                -0.0211501  |      0.239631 |              -0.0353953 |               -0.0355864   |      0.138249 |         0.180106 |        -0.14781   |
 | MM_ACCUMULATION      |     135 |              0.0034119  |                 0.00494877 |      0.674074 |              0.00594031 |                0.0100067   |      0.622222 |              0.00563109 |                 0.0138323  |      0.614815 |               0.0100166 |                0.0106326   |      0.592593 |         0.142329 |        -0.135196  |
 | MM_EXPANSION         |     160 |              0.00603311 |                 0.00581611 |      0.6375   |              0.0124044  |                0.010872    |      0.66875  |              0.0240605  |                 0.0247439  |      0.6875   |               0.0420188 |                0.0386433   |      0.80625  |         0.239115 |        -0.116012  |
 | MM_CROWDED_EXPANSION |     106 |              0.00844219 |                 0.00883771 |      0.669811 |              0.0171738  |                0.0184207   |      0.745283 |              0.0368913  |                 0.0345373  |      0.886792 |               0.0611155 |                0.0616258   |      0.95283  |         0.18041  |        -0.0337237 |
@@ -97,14 +97,14 @@ Yes, as a research page and monitoring layer. The lifecycle state, velocity, acc
 
 | mm_feature         | gold_horizon   |   lag_weeks |   correlation |   rank_correlation |   sample_count | interpretation                                              |   abs_rank_correlation |
 |:-------------------|:---------------|------------:|--------------:|-------------------:|---------------:|:------------------------------------------------------------|-----------------------:|
-| mm_velocity_4w     | 4W             |           0 |      0.483598 |           0.568503 |            846 | same_week_positive_historical_alignment                     |               0.568503 |
-| mm_acceleration_4w | 4W             |          -4 |     -0.433565 |          -0.504899 |            842 | gold_or_later_mm_alignment_4w_negative_historical_alignment |               0.504899 |
-| mm_acceleration_8w | 8W             |          -8 |     -0.430523 |          -0.485216 |            834 | gold_or_later_mm_alignment_8w_negative_historical_alignment |               0.485216 |
-| mm_velocity_8w     | 8W             |           0 |      0.424445 |           0.473064 |            842 | same_week_positive_historical_alignment                     |               0.473064 |
-| mm_velocity_4w     | 2W             |           0 |      0.337931 |           0.423359 |            846 | same_week_positive_historical_alignment                     |               0.423359 |
-| mm_velocity_12w    | 8W             |           0 |      0.368958 |           0.414863 |            838 | same_week_positive_historical_alignment                     |               0.414863 |
-| mm_velocity_8w     | 4W             |           0 |      0.358488 |           0.402637 |            842 | same_week_positive_historical_alignment                     |               0.402637 |
-| mm_velocity_8w     | 8W             |           2 |      0.355691 |           0.401462 |            840 | mm_feature_leads_gold_2w_positive_historical_alignment      |               0.401462 |
+| mm_velocity_4w     | 4W             |           0 |      0.48405  |           0.569179 |            847 | same_week_positive_historical_alignment                     |               0.569179 |
+| mm_acceleration_4w | 4W             |          -4 |     -0.432498 |          -0.502702 |            843 | gold_or_later_mm_alignment_4w_negative_historical_alignment |               0.502702 |
+| mm_acceleration_8w | 8W             |          -8 |     -0.43089  |          -0.485726 |            835 | gold_or_later_mm_alignment_8w_negative_historical_alignment |               0.485726 |
+| mm_velocity_8w     | 8W             |           0 |      0.42433  |           0.473098 |            843 | same_week_positive_historical_alignment                     |               0.473098 |
+| mm_velocity_4w     | 2W             |           0 |      0.335405 |           0.420137 |            847 | same_week_positive_historical_alignment                     |               0.420137 |
+| mm_velocity_12w    | 8W             |           0 |      0.370175 |           0.416031 |            839 | same_week_positive_historical_alignment                     |               0.416031 |
+| mm_velocity_8w     | 4W             |           0 |      0.358542 |           0.402865 |            843 | same_week_positive_historical_alignment                     |               0.402865 |
+| mm_velocity_8w     | 8W             |           2 |      0.356327 |           0.402269 |            841 | mm_feature_leads_gold_2w_positive_historical_alignment      |               0.402269 |
 
 ## Method Notes
 

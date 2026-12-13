@@ -4,8 +4,8 @@
   "source": "Yahoo Finance chart",
   "scope": {
     "cot_start": "2009-09-01",
-    "cot_end": "2026-12-01",
-    "as_of": "2026-12-06T00:00:03.492851+00:00",
+    "cot_end": "2026-12-08",
+    "as_of": "2026-12-13T00:00:05.536366+00:00",
     "scope_months": null,
     "scope_mode": "ALL_MASTER",
     "coverage_scope": "ALL_MASTER",
@@ -137688,7 +137688,7 @@
       "observed_sessions": 5,
       "expected_sessions": 5,
       "week_state": "ENDED",
-      "archive_status": "CURRENT_QUERY",
+      "archive_status": "CURRENT_DAILY_WITH_ARCHIVED_HOURLY",
       "observed_session_dates": [
         "2026-08-03",
         "2026-08-04",
@@ -137822,7 +137822,6 @@
         }
       ],
       "high_first_hour_bucket_verified": true,
-      "high_weekday_taipei": "Friday",
       "low_date": "2026-08-03",
       "low_weekday": "Monday",
       "low_dates": [
@@ -137852,7 +137851,13 @@
         }
       ],
       "low_first_hour_bucket_verified": true,
+      "high_weekday_taipei": "Friday",
       "low_weekday_taipei": "Monday",
+      "hourly_archive_reference": {
+        "provenance_id": "26a4f897a06349f85044e55c763b105f9a28e5e885112b33e5ccca3810e8740d",
+        "source_snapshot_sha256": "26a4f897a06349f85044e55c763b105f9a28e5e885112b33e5ccca3810e8740d",
+        "source_snapshot_as_of": "2026-12-06T00:00:03.492851+00:00"
+      },
       "time_precision": "hour_bucket",
       "extreme_order": "LOW_THEN_HIGH"
     },
@@ -140935,6 +140940,190 @@
       "cot_date": "2026-12-01",
       "week_start": "2026-12-07",
       "week_end": "2026-12-11",
+      "open": 3825.60009765625,
+      "high": 3881.199951171875,
+      "low": 3662.300048828125,
+      "close": 3743.699951171875,
+      "change": -81.900146484375,
+      "change_pct": -0.02140844426853472,
+      "range": 218.89990234375,
+      "range_pct": 0.057219755530082406,
+      "coverage_status": "COMPLETE_DAILY",
+      "observed_sessions": 5,
+      "expected_sessions": 5,
+      "week_state": "ENDED",
+      "archive_status": "CURRENT_QUERY",
+      "observed_session_dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "expected_session_dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "missing_session_dates": [],
+      "unexpected_session_dates": [],
+      "hourly_coverage_status": "COMPLETE_OBSERVED_HOURLY",
+      "observed_hourly_bars": 115,
+      "expected_hourly_bars": 115,
+      "holiday_affected": false,
+      "calendar_note": "Weekday daily-bar labels; normal COMEX 18:00–17:00 America/New_York sessions.",
+      "calendar_sources": [
+        "https://www.cmegroup.com/market-regulation/files/gold-futures-and-options-fact-card.pdf"
+      ],
+      "source": "Yahoo Finance GC=F",
+      "price_feed": "GC=F",
+      "currency": "USD",
+      "price_semantics": "First daily session open and last daily vendor close; not an official CME settlement series.",
+      "time_semantics": "Source intraday bucket of at most one hour, not the exact minute of an extremum. First matching observed bucket only when daily prices reconcile.",
+      "week_timezone": "America/New_York",
+      "display_timezone": "Asia/Taipei",
+      "window_start_utc": "2026-12-06T23:00:00+00:00",
+      "window_end_utc": "2026-12-11T22:00:00+00:00",
+      "week_start_at": "2026-12-06T23:00:00+00:00",
+      "week_end_at": "2026-12-11T22:00:00+00:00",
+      "bars": [
+        {
+          "date": "2026-12-07",
+          "open": 3825.60009765625,
+          "high": 3847.800048828125,
+          "low": 3771.60009765625,
+          "close": 3784.800048828125
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3805.199951171875,
+          "high": 3826.300048828125,
+          "low": 3778.89990234375,
+          "close": 3797.10009765625
+        },
+        {
+          "date": "2026-12-09",
+          "open": 3784.10009765625,
+          "high": 3881.199951171875,
+          "low": 3740.0,
+          "close": 3801.800048828125
+        },
+        {
+          "date": "2026-12-10",
+          "open": 3857.699951171875,
+          "high": 3867.10009765625,
+          "low": 3702.89990234375,
+          "close": 3745.800048828125
+        },
+        {
+          "date": "2026-12-11",
+          "open": 3704.89990234375,
+          "high": 3763.10009765625,
+          "low": 3662.300048828125,
+          "close": 3743.699951171875
+        }
+      ],
+      "daily_coverage_category": "COMPLETE_EXPECTED_LABELS",
+      "daily_coverage_note": "本週五個預期日 K 標籤均存在；小時行情完整度另行核對。",
+      "quarantined_ohlc_dates": [],
+      "source_null_dates": [],
+      "confirmed_source_gap_dates": [],
+      "unverified_missing_session_dates": [],
+      "daily_coverage_semantics": "Vendor daily-label coverage, not all intraday trading or exact extrema-time coverage",
+      "research_window_mode": "OBSERVATION_NEXT_CALENDAR_WEEK",
+      "research_availability_status": "RELEASE_TIME_UNVERIFIED",
+      "not_ex_ante_available": null,
+      "no_lookahead_eligible": null,
+      "original_scheduled_release_date": null,
+      "revised_publication_date": null,
+      "scheduled_release_date": null,
+      "planned_release_window_start": null,
+      "planned_release_window_end": null,
+      "actual_publication_date": null,
+      "scheduled_release_relation": "UNKNOWN",
+      "release_evidence_kind": null,
+      "release_evidence_sources": [],
+      "release_mapping_inferred": false,
+      "release_evidence_date_precision": null,
+      "release_evidence_note": null,
+      "publication_delayed": null,
+      "actual_cot_release_at_utc": null,
+      "actual_cot_release_source_url": null,
+      "revision_risk": false,
+      "point_in_time_vintage_unverified": false,
+      "revision_note": null,
+      "revision_publication_dates": [],
+      "revision_release_at_utc": null,
+      "research_availability_note": "Observation-next-calendar-week outcome only. Actual CFTC publication time is unverified; do not assume this row was available before the outcome week.",
+      "high_date": "2026-12-09",
+      "high_weekday": "Wednesday",
+      "high_dates": [
+        "2026-12-09"
+      ],
+      "high_daily_tie_count": 1,
+      "high_time_utc": "2026-12-09T21:00:00+00:00",
+      "high_time_taipei": "2026-12-10T05:00:00+08:00",
+      "high_time_range_taipei": {
+        "start": "2026-12-10T05:00:00+08:00",
+        "end": "2026-12-10T06:00:00+08:00"
+      },
+      "high_time_range_utc": {
+        "start": "2026-12-09T21:00:00+00:00",
+        "end": "2026-12-09T22:00:00+00:00"
+      },
+      "high_time_precision": "hour_bucket",
+      "high_time_reason": "MATCHED_FIRST_OBSERVED_HOUR_BUCKET",
+      "high_hour_bucket_tie_count": 1,
+      "high_observed_hour_buckets": [
+        {
+          "start_utc": "2026-12-09T21:00:00+00:00",
+          "end_utc": "2026-12-09T22:00:00+00:00",
+          "start_taipei": "2026-12-10T05:00:00+08:00",
+          "end_taipei": "2026-12-10T06:00:00+08:00",
+          "session_date": "2026-12-09"
+        }
+      ],
+      "high_first_hour_bucket_verified": true,
+      "high_weekday_taipei": "Thursday",
+      "low_date": "2026-12-11",
+      "low_weekday": "Friday",
+      "low_dates": [
+        "2026-12-11"
+      ],
+      "low_daily_tie_count": 1,
+      "low_time_utc": "2026-12-11T04:00:00+00:00",
+      "low_time_taipei": "2026-12-11T12:00:00+08:00",
+      "low_time_range_taipei": {
+        "start": "2026-12-11T12:00:00+08:00",
+        "end": "2026-12-11T13:00:00+08:00"
+      },
+      "low_time_range_utc": {
+        "start": "2026-12-11T04:00:00+00:00",
+        "end": "2026-12-11T05:00:00+00:00"
+      },
+      "low_time_precision": "hour_bucket",
+      "low_time_reason": "MATCHED_FIRST_OBSERVED_HOUR_BUCKET",
+      "low_hour_bucket_tie_count": 1,
+      "low_observed_hour_buckets": [
+        {
+          "start_utc": "2026-12-11T04:00:00+00:00",
+          "end_utc": "2026-12-11T05:00:00+00:00",
+          "start_taipei": "2026-12-11T12:00:00+08:00",
+          "end_taipei": "2026-12-11T13:00:00+08:00",
+          "session_date": "2026-12-11"
+        }
+      ],
+      "low_first_hour_bucket_verified": true,
+      "low_weekday_taipei": "Friday",
+      "time_precision": "hour_bucket",
+      "extreme_order": "HIGH_THEN_LOW"
+    },
+    {
+      "cot_date": "2026-12-08",
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-18",
       "open": null,
       "high": null,
       "low": null,
@@ -140950,11 +141139,11 @@
       "archive_status": "CURRENT_QUERY",
       "observed_session_dates": [],
       "expected_session_dates": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "missing_session_dates": [],
       "unexpected_session_dates": [],
@@ -140973,10 +141162,10 @@
       "time_semantics": "Source intraday bucket of at most one hour, not the exact minute of an extremum. First matching observed bucket only when daily prices reconcile.",
       "week_timezone": "America/New_York",
       "display_timezone": "Asia/Taipei",
-      "window_start_utc": "2026-12-06T23:00:00+00:00",
-      "window_end_utc": "2026-12-11T22:00:00+00:00",
-      "week_start_at": "2026-12-06T23:00:00+00:00",
-      "week_end_at": "2026-12-11T22:00:00+00:00",
+      "window_start_utc": "2026-12-13T23:00:00+00:00",
+      "window_end_utc": "2026-12-18T22:00:00+00:00",
+      "week_start_at": "2026-12-13T23:00:00+00:00",
+      "week_end_at": "2026-12-18T22:00:00+00:00",
       "bars": [],
       "daily_coverage_category": "PENDING",
       "daily_coverage_note": "目標週尚未開始，行情保留空值。",
@@ -141041,26 +141230,26 @@
     }
   ],
   "coverage_summary": {
-    "rows": 901,
-    "COMPLETE_DAILY": 800,
+    "rows": 902,
+    "COMPLETE_DAILY": 801,
     "PARTIAL": 100,
     "PENDING": 1,
     "MISSING": 0,
-    "hour_bucket_highs": 99,
-    "hour_bucket_lows": 83
+    "hour_bucket_highs": 100,
+    "hour_bucket_lows": 84
   },
   "provenance": {
     "master": {
       "file": "ghpr_master_weekly.csv",
-      "sha256": "e41da8bce5f3112df487d498eb4e2eea5658112cd62c78a46d7e48a8b46de894"
+      "sha256": "e13e0e1a11c56fc9b5666103dbeb33773e718d98f6eaf66880912e18bb2dba0a"
     },
     "daily": {
       "file": "gold_daily_ohlc.csv",
-      "sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061"
+      "sha256": "f53b2325a3b90a00699641fbb89ba7115617b89044f4848aaa068e04e66f6b3e"
     },
     "hourly": {
       "file": "gc_f_1h_normalized.csv",
-      "sha256": "e0b1483198e18377840f16e6766ad574a066a691a640641704dbe5a773f70fe9"
+      "sha256": "f5adfccdff4d6f7b583f5990738079ce143a2c6c2b5aa2d240cd12feefe2e19b"
     },
     "calendar": {
       "file": "source_calendar.json",
@@ -141069,7 +141258,7 @@
     "price_coverage": {
       "schema_version": 2,
       "normalization_version": "ghpr-prices-v2",
-      "normalized_at_utc": "2026-12-06T00:01:36.387225+00:00",
+      "normalized_at_utc": "2026-12-13T00:01:35.370538+00:00",
       "symbol": "GC=F",
       "source": "Yahoo Finance chart",
       "notes": [
@@ -141087,27 +141276,22 @@
           "missing_ohlc_chart_slot": 495,
           "outside_cme_regular_session": 7
         },
-        "first": "2026-08-02T22:00:00+00:00",
-        "last": "2026-12-04T21:00:00+00:00",
+        "first": "2026-08-09T22:00:00+00:00",
+        "last": "2026-12-11T21:00:00+00:00",
         "normalized_file": "gc_f_1h_normalized.csv",
         "normalized_json_file": "gc_f_1h_normalized.json",
-        "normalized_sha256": "e0b1483198e18377840f16e6766ad574a066a691a640641704dbe5a773f70fe9",
-        "raw_sha256": "2b101f489ae2932b303548e0f43a9858fa819f38c02265a4922c07ea32d6d133",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785628800&period2=1796515200&interval=1h&events=history",
-        "fetched_at_utc": "2026-12-06T00:01:36.010647+00:00",
-        "requested_start_utc": "2026-08-02T00:00:00+00:00",
-        "requested_end_exclusive_utc": "2026-12-06T00:00:00+00:00",
+        "normalized_sha256": "f5adfccdff4d6f7b583f5990738079ce143a2c6c2b5aa2d240cd12feefe2e19b",
+        "raw_sha256": "d235f9e641ae937c0feaeb2556c0bcee7375a99e77ac1a4236c39c57e3f00445",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1786233600&period2=1797120000&interval=1h&events=history",
+        "fetched_at_utc": "2026-12-13T00:01:34.843266+00:00",
+        "requested_start_utc": "2026-08-09T00:00:00+00:00",
+        "requested_end_exclusive_utc": "2026-12-13T00:00:00+00:00",
         "exchange": "COMEX",
         "exchange_timezone": "America/New_York",
         "currency": "USD",
         "instrument_type": "FUTURE",
         "ohlc_bounds_issues": 0,
         "per_provisional_session_counts": {
-          "2026-08-03": 23,
-          "2026-08-04": 23,
-          "2026-08-05": 23,
-          "2026-08-06": 23,
-          "2026-08-07": 23,
           "2026-08-10": 23,
           "2026-08-11": 23,
           "2026-08-12": 23,
@@ -141191,7 +141375,12 @@
           "2026-12-01": 23,
           "2026-12-02": 23,
           "2026-12-03": 23,
-          "2026-12-04": 23
+          "2026-12-04": 23,
+          "2026-12-07": 23,
+          "2026-12-08": 23,
+          "2026-12-09": 23,
+          "2026-12-10": 23,
+          "2026-12-11": 23
         }
       }
     },
@@ -143602,7 +143791,7 @@
     ]
   },
   "source_window_start": null,
-  "hourly_source_window_start": "2026-08-02T00:00:00+00:00",
+  "hourly_source_window_start": "2026-08-09T00:00:00+00:00",
   "archived_provenance": {
     "82da48a32254615ab1a4ede507c9f5846ab2d0cfb2e4bac9e1f554aa27c49187": {
       "master": {
@@ -145420,17 +145609,168 @@
         "file": "cot_release_evidence.json",
         "sha256": "a73b6093bf7bbc744321326e86c48ebb823ba17dba7e799c75070d5d3ca13b2e"
       }
+    },
+    "26a4f897a06349f85044e55c763b105f9a28e5e885112b33e5ccca3810e8740d": {
+      "master": {
+        "file": "ghpr_master_weekly.csv",
+        "sha256": "e41da8bce5f3112df487d498eb4e2eea5658112cd62c78a46d7e48a8b46de894"
+      },
+      "daily": {
+        "file": "gold_daily_ohlc.csv",
+        "sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061"
+      },
+      "hourly": {
+        "file": "gc_f_1h_normalized.csv",
+        "sha256": "e0b1483198e18377840f16e6766ad574a066a691a640641704dbe5a773f70fe9"
+      },
+      "calendar": {
+        "file": "source_calendar.json",
+        "sha256": "0d7783d774c4c40aefcb48f949c750bb92f36fea577c3c43828c7c4fd0c3cbed"
+      },
+      "price_coverage": {
+        "schema_version": 2,
+        "normalization_version": "ghpr-prices-v2",
+        "normalized_at_utc": "2026-12-06T00:01:36.387225+00:00",
+        "symbol": "GC=F",
+        "source": "Yahoo Finance chart",
+        "notes": [
+          "No COT outcome table is produced by this script.",
+          "Daily OHLC dates are labels, not intraday extreme timestamps.",
+          "Hourly timestamps denote one-hour buckets, not exact extreme times.",
+          "Hourly regular-session filtering does not establish holiday-specific coverage completeness.",
+          "No interpolation or fill or other instruments are used."
+        ],
+        "1h": {
+          "raw_rows": 2508,
+          "normalized_rows": 2006,
+          "excluded_rows": 502,
+          "exclusion_counts": {
+            "missing_ohlc_chart_slot": 495,
+            "outside_cme_regular_session": 7
+          },
+          "first": "2026-08-02T22:00:00+00:00",
+          "last": "2026-12-04T21:00:00+00:00",
+          "normalized_file": "gc_f_1h_normalized.csv",
+          "normalized_json_file": "gc_f_1h_normalized.json",
+          "normalized_sha256": "e0b1483198e18377840f16e6766ad574a066a691a640641704dbe5a773f70fe9",
+          "raw_sha256": "2b101f489ae2932b303548e0f43a9858fa819f38c02265a4922c07ea32d6d133",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785628800&period2=1796515200&interval=1h&events=history",
+          "fetched_at_utc": "2026-12-06T00:01:36.010647+00:00",
+          "requested_start_utc": "2026-08-02T00:00:00+00:00",
+          "requested_end_exclusive_utc": "2026-12-06T00:00:00+00:00",
+          "exchange": "COMEX",
+          "exchange_timezone": "America/New_York",
+          "currency": "USD",
+          "instrument_type": "FUTURE",
+          "ohlc_bounds_issues": 0,
+          "per_provisional_session_counts": {
+            "2026-08-03": 23,
+            "2026-08-04": 23,
+            "2026-08-05": 23,
+            "2026-08-06": 23,
+            "2026-08-07": 23,
+            "2026-08-10": 23,
+            "2026-08-11": 23,
+            "2026-08-12": 23,
+            "2026-08-13": 23,
+            "2026-08-14": 23,
+            "2026-08-17": 23,
+            "2026-08-18": 23,
+            "2026-08-19": 23,
+            "2026-08-20": 23,
+            "2026-08-21": 23,
+            "2026-08-24": 23,
+            "2026-08-25": 23,
+            "2026-08-26": 23,
+            "2026-08-27": 23,
+            "2026-08-28": 23,
+            "2026-08-31": 23,
+            "2026-09-01": 23,
+            "2026-09-02": 23,
+            "2026-09-03": 23,
+            "2026-09-04": 23,
+            "2026-09-08": 17,
+            "2026-09-09": 23,
+            "2026-09-10": 23,
+            "2026-09-11": 23,
+            "2026-09-14": 23,
+            "2026-09-15": 23,
+            "2026-09-16": 23,
+            "2026-09-17": 23,
+            "2026-09-18": 23,
+            "2026-09-21": 23,
+            "2026-09-22": 23,
+            "2026-09-23": 23,
+            "2026-09-24": 23,
+            "2026-09-25": 23,
+            "2026-09-28": 23,
+            "2026-09-29": 23,
+            "2026-09-30": 23,
+            "2026-10-01": 23,
+            "2026-10-02": 23,
+            "2026-10-05": 23,
+            "2026-10-06": 23,
+            "2026-10-07": 23,
+            "2026-10-08": 23,
+            "2026-10-09": 23,
+            "2026-10-12": 23,
+            "2026-10-13": 23,
+            "2026-10-14": 23,
+            "2026-10-15": 23,
+            "2026-10-16": 23,
+            "2026-10-19": 23,
+            "2026-10-20": 23,
+            "2026-10-21": 23,
+            "2026-10-22": 23,
+            "2026-10-23": 23,
+            "2026-10-26": 23,
+            "2026-10-27": 23,
+            "2026-10-28": 23,
+            "2026-10-29": 23,
+            "2026-10-30": 23,
+            "2026-11-02": 23,
+            "2026-11-03": 23,
+            "2026-11-04": 23,
+            "2026-11-05": 23,
+            "2026-11-06": 23,
+            "2026-11-09": 23,
+            "2026-11-10": 23,
+            "2026-11-11": 23,
+            "2026-11-12": 23,
+            "2026-11-13": 23,
+            "2026-11-16": 23,
+            "2026-11-17": 23,
+            "2026-11-18": 23,
+            "2026-11-19": 23,
+            "2026-11-20": 23,
+            "2026-11-23": 23,
+            "2026-11-24": 23,
+            "2026-11-25": 23,
+            "2026-11-26": 6,
+            "2026-11-27": 5,
+            "2026-11-30": 23,
+            "2026-12-01": 23,
+            "2026-12-02": 23,
+            "2026-12-03": 23,
+            "2026-12-04": 23
+          }
+        }
+      },
+      "cot_release_calendar": {
+        "file": "cot_release_evidence.json",
+        "sha256": "a73b6093bf7bbc744321326e86c48ebb823ba17dba7e799c75070d5d3ca13b2e"
+      }
     }
   },
   "retained_history_rows": [],
   "archive_summary": {
     "preserved_complete_rows": 0,
-    "daily_recomputed_hourly_archived_rows": 95,
+    "daily_recomputed_hourly_archived_rows": 96,
     "outside_active_scope_rows": 0,
     "rule": "Full-history D1 is recalculated. Outside the H1 query window, prior hourly evidence is retained only when daily prices and coverage agree; PARTIAL stays PARTIAL. Current-window gaps are never masked."
   },
   "input_audit": {
-    "daily_accepted": 4325,
+    "daily_accepted": 4330,
     "hourly_accepted": 2006,
     "daily_rejections": [],
     "hourly_rejections": []

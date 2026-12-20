@@ -26,36 +26,36 @@ Net 8W is the current swing baseline. Net 26W is the research candidate because 
 
 | Field | Value |
 |---|---|
-| date | `2026-12-08` |
-| gold_close | `3,797.10` |
-| long_baseline_8w | `2.56 pct points` |
-| long_candidate_26w | `-8.97 pct points` |
+| date | `2026-12-16` |
+| gold_close | `3,638.80` |
+| long_baseline_8w | `16.67 pct points` |
+| long_candidate_26w | `-3.21 pct points` |
 | long_alignment_status | `BASELINE_POSITIVE_CANDIDATE_NEGATIVE` |
-| short_baseline_8w | `17.95 pct points` |
-| short_candidate_2w | `7.69 pct points` |
-| short_candidate_4w | `26.28 pct points` |
-| short_candidate_fast_avg | `16.99 pct points` |
+| short_baseline_8w | `17.31 pct points` |
+| short_candidate_2w | `-1.92 pct points` |
+| short_candidate_4w | `5.77 pct points` |
+| short_candidate_fast_avg | `1.92 pct points` |
 | short_alignment_status | `SAME_DIRECTION_POSITIVE` |
-| net_baseline_8w | `-8.97 pct points` |
-| net_candidate_26w | `-17.95 pct points` |
-| net_alignment_status | `SAME_DIRECTION_NEGATIVE` |
+| net_baseline_8w | `2.56 pct points` |
+| net_candidate_26w | `-17.31 pct points` |
+| net_alignment_status | `BASELINE_POSITIVE_CANDIDATE_NEGATIVE` |
 | overall_velocity_reading | `MEDIUM_TERM_STRUCTURE_WEAKENING` |
 
 ## 7. Overall Reading Distribution
 
 | Reading | Count |
 |---|---:|
-| MEDIUM_TERM_STRUCTURE_WEAKENING | 398 |
+| MEDIUM_TERM_STRUCTURE_WEAKENING | 399 |
 | MEDIUM_TERM_PARTICIPATION_BUILDING | 333 |
 | MIXED_STRUCTURE | 112 |
-| SHORT_TERM_RECOVERY_MEDIUM_TERM_UNCONFIRMED | 53 |
+| SHORT_TERM_RECOVERY_MEDIUM_TERM_UNCONFIRMED | 54 |
 | SHORT_TERM_ONLY_REACTION | 6 |
 
 ## 8. Are Long / Short / Net Aligned?
 
 - Long alignment: `BASELINE_POSITIVE_CANDIDATE_NEGATIVE`.
 - Short alignment: `SAME_DIRECTION_POSITIVE`.
-- Net alignment: `SAME_DIRECTION_NEGATIVE`.
+- Net alignment: `BASELINE_POSITIVE_CANDIDATE_NEGATIVE`.
 - Overall reading: `MEDIUM_TERM_STRUCTURE_WEAKENING`.
 
 ## 9. Should GHPR Replace 8W Now?

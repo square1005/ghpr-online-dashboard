@@ -1,37 +1,37 @@
 {
   "schema": "ghpr.auto-update.v1",
-  "run_id": "20261213T000000Z-634bc36f",
+  "run_id": "20261220T000000Z-3bc4725f",
   "status": "data_ready",
-  "started_at_utc": "2026-12-13T00:00:00.814318+00:00",
-  "last_success_at_utc": "2026-12-13T00:01:34.557891+00:00",
-  "previous_good_run_id": "20261206T000000Z-ced398c3",
+  "started_at_utc": "2026-12-20T00:00:00.933035+00:00",
+  "last_success_at_utc": "2026-12-20T00:01:48.434191+00:00",
+  "previous_good_run_id": "20261213T000000Z-634bc36f",
   "error": null,
   "host_dependency": "Windows host on, Administrator logged in, network and existing Git credential manager available",
   "schedule": "Every Sunday at 08:00 Asia/Taipei (Sunday 00:00 UTC); after an offline missed week, catch up on next login; host on and Administrator logged in",
   "scheduler_invocation": true,
   "trigger_reason": "scheduled_slot",
-  "trigger_slot_utc": "2026-12-13T00:00:00+00:00",
+  "trigger_slot_utc": "2026-12-20T00:00:00+00:00",
   "natural_schedule_note": "Verify scheduler-status.json heartbeat, trigger reason, slot and published GitHub commit; startup_catchup is not a later scheduled_slot.",
-  "source_commit": "94b1f7b00c997a377a13a8935ca382bdd9e9d89e",
+  "source_commit": "1cb767ec868c0ad7a1182287b79991e2801d020f",
   "daily_cache": {
     "restored": true,
-    "source_run_id": "20261206T000000Z-ced398c3",
-    "sha256": "b673437b6bc3f4a9031fc630eed75a8afffe106e05c38605efdac09836ca967f",
-    "ohlc_sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061"
+    "source_run_id": "20261213T000000Z-634bc36f",
+    "sha256": "8da68ef2535a311c5ec263220845df241fc3112b8388514e786ecee52a738fde",
+    "ohlc_sha256": "f53b2325a3b90a00699641fbb89ba7115617b89044f4848aaa068e04e66f6b3e"
   },
   "next_week_window": {
     "coverage_mode": "ALL_MASTER_HISTORY",
-    "price_start": "2026-08-09",
-    "today_utc": "2026-12-13",
+    "price_start": "2026-08-16",
+    "today_utc": "2026-12-20",
     "hourly_lookback_limited": false,
     "recent_price_refresh_days": 120,
     "hourly_max_query_days": 729,
     "daily_input": "data/processed/gold_daily_ohlc.csv",
-    "as_of_utc": "2026-12-13T00:00:05.536366+00:00",
+    "as_of_utc": "2026-12-20T00:00:09.182840+00:00",
     "daily_history_check": {
-      "master_rows": 902,
+      "master_rows": 904,
       "daily_first_date": "2009-08-18",
-      "daily_latest_date": "2026-12-11",
+      "daily_latest_date": "2026-12-18",
       "first_outcome_week": "2009-09-07"
     }
   },
@@ -39,11 +39,11 @@
   "source_status": {
     "cftc": {
       "url": "https://www.cftc.gov/dea/newcot/f_disagg.txt",
-      "observation_date": "2026-12-08",
-      "fetched_at_utc": "2026-12-13T00:00:09.888505+00:00",
-      "sha256": "121b24b35eff37cc06058cfb5e0a78c39cfb67ca27ebdf409c2858e030edd72a",
-      "response_sha256": "0e9ecc54b72dd2a777b62e2d5970ca30bb176265d8e26eb05b95225afc88d9e2",
-      "response_last_modified": "Fri, 11 Dec 2026 20:27:02 GMT",
+      "observation_date": "2026-12-16",
+      "fetched_at_utc": "2026-12-20T00:00:13.665535+00:00",
+      "sha256": "e85a7caf8ce799b999266ba386b2df4232db587b0a3a8c121b4233c7459f0c08",
+      "response_sha256": "89c081839c4356a40e037e23da5d3efce16c13c7bb17aa9361df6f2aab8fb327",
+      "response_last_modified": "Fri, 18 Dec 2026 20:27:49 GMT",
       "actual_publication_at_utc": null,
       "publication_time_note": "Fetch time and HTTP Last-Modified are not verified actual publication time.",
       "report_type": "Disaggregated Futures Only",
@@ -51,19 +51,19 @@
     },
     "schema_version": 1,
     "gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1785974400&period2=1797120010&interval=1d",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1786579200&period2=1797724813&interval=1d",
       "symbol": "GC=F",
       "instrument": "COMEX gold futures proxy",
-      "observation_date": "2026-12-11",
-      "fetched_at_utc": "2026-12-13T00:00:10.863486+00:00",
-      "sha256": "8da68ef2535a311c5ec263220845df241fc3112b8388514e786ecee52a738fde",
-      "response_sha256": "2db3b1e5a97c515e572f408d38f92b021788b5f4b86be40453a2ec21cb9cae1c",
-      "ohlc_sha256": "f53b2325a3b90a00699641fbb89ba7115617b89044f4848aaa068e04e66f6b3e",
+      "observation_date": "2026-12-18",
+      "fetched_at_utc": "2026-12-20T00:00:14.660047+00:00",
+      "sha256": "bf50c8f3c99a26e1c0e81788f810423a3ea9b321aa92bb9aa0695d787929c7df",
+      "response_sha256": "6fd4e693cda4a113a910cb1bdf4fcf541db6ab19ca99f73a44ef4e844c59fe45",
+      "ohlc_sha256": "d3d444430bdf2c2da2627efca42f43281eb399176bdd53072a46bbc14954bf9f",
       "dataset_mode": "incremental_merge",
       "previous_snapshot": {
-        "sha256": "b673437b6bc3f4a9031fc630eed75a8afffe106e05c38605efdac09836ca967f",
-        "ohlc_sha256": "bad80b67eb74ea3da45b1414404d9636e60e595e6c00fafb26e4765156d22061",
-        "metadata_sha256": "4a1b1881c7d9b4ab702b33666319d3ed7cb1f2de74cffb28d8a4e5ab860781df"
+        "sha256": "8da68ef2535a311c5ec263220845df241fc3112b8388514e786ecee52a738fde",
+        "ohlc_sha256": "f53b2325a3b90a00699641fbb89ba7115617b89044f4848aaa068e04e66f6b3e",
+        "metadata_sha256": "62d5c92f55596138c7c95800b504408f74b5237fe52cbdb4b099ecb2ffb491c7"
       },
       "capture_ledger": [
         {
@@ -148,12 +148,19 @@
           "requested_start_utc": "2026-08-06T00:00:00+00:00",
           "requested_end_utc_exclusive": "2026-12-13T00:00:10+00:00",
           "fetched_at_utc": "2026-12-13T00:00:10.018395+00:00"
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1786579200&period2=1797724813&interval=1d",
+          "sha256": "6fd4e693cda4a113a910cb1bdf4fcf541db6ab19ca99f73a44ef4e844c59fe45",
+          "requested_start_utc": "2026-08-13T00:00:00+00:00",
+          "requested_end_utc_exclusive": "2026-12-20T00:00:13+00:00",
+          "fetched_at_utc": "2026-12-20T00:00:13.805343+00:00"
         }
       ],
       "response_scope": "latest capture only; merged series is identified by sha256 and ohlc_sha256",
       "raw_retention": "Latest raw response only in this snapshot; capture ledger retains prior hashes and URLs, not prior raw bytes.",
       "refresh_overlap_days": 120,
-      "request_start_date": "2026-08-06",
+      "request_start_date": "2026-08-13",
       "close_quarantined_records": [],
       "coverage_validation": "Known cached dates in the requested overlap must recur; recent invalid bars fail. Absent never-before-seen sessions are not proven present by the four-day freshness limit; downstream week coverage remains explicit.",
       "bar_interval": "1d",
